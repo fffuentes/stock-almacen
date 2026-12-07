@@ -1,9 +1,9 @@
-04.12.2026                                   Salida dinámica de lista                                                                                        1
+07.12.2026                                   Salida dinámica de lista                                                                                        1
 
 
 		Material	Alm.	Grupo art.	Texto breve material	UMB	LibrUtiliz	Insp.cal.	Bloqueado	Valor libre util.	Valor en insp.cal.	Valor stock bloq.
 
-		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    4,525	       0	       0	       76,580.44	             0.00	            0.00
+		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    5,057	       0	       0	       85,574.11	             0.00	            0.00
 		300000	0230	MRE001	ABRAZADERA 1 1/2" 13MHHM 119-28 CLAMP SA	UN	        9	       0	       0	          300.35	             0.00	            0.00
 		300002	0230	MRE001	ABRAZADERA 2" 13MHHM 119-30 CLAMP	UN	       14	       0	       0	          492.92	             0.00	            0.00
 		300003	0230	MRE001	ABRAZADERA 3" 13MHHM 119-34 CLAMP	UN	        4	       0	       0	          166.19	             0.00	            0.00
@@ -74,8 +74,7 @@
 		300301	0230	MRE002	RODAMIENTO 3203 ANGULAR 00.0351	UN	        6	       0	       0	          892.96	             0.00	            0.00
 		300303	0230	MRE002	RODAMIENTO 3205-B 2RS EQUIV. (63205)	UN	        3	       0	       0	          788.19	             0.00	            0.00
 		300304	0230	MRE002	RODAMIENTO 3206 2RS (CAA176)	UN	        3	       0	       0	        1,266.97	             0.00	            0.00
-		300306	0230	MRE002	RODAMIENTO 3208 B FAG	UN	        1	       0	       0	          554.19	             0.00	            0.00
-		300306	0280	MRE002	RODAMIENTO 3208 B FAG	UN	        8	       0	       0	        4,433.51	             0.00	            0.00
+		300306	0230	MRE002	RODAMIENTO 3208 B FAG	UN	        9	       0	       0	        4,987.70	             0.00	            0.00
 		300308	0230	MRE002	RODAMIENTO 3210B	UN	        4	       0	       0	        2,183.38	             0.00	            0.00
 		300313	0230	MRE002	RODAMIENTO 32206	UN	        4	       0	       0	          327.32	             0.00	            0.00
 		300320	0230	MRE002	RODAMIENTO 33061ZKL » 5206	UN	        2	       0	       0	          737.14	             0.00	            0.00
@@ -112,7 +111,7 @@
 		300414	0230	MRE002	RODAMIENTO 6209 2RS	UN	        6	       0	       0	          668.44	             0.00	            0.00
 		300415	0230	MRE002	RODAMIENTO 6210 2RS = 344733	UN	        6	       0	       0	          811.75	             0.00	            0.00
 		300417	0230	MRE002	RODAMIENTO 6212 2RS	UN	       15	       0	       0	        3,025.13	             0.00	            0.00
-		300418	0230	MRE002	RODAMIENTO 6213 2RS	UN	       22	       0	       0	        6,625.00	             0.00	            0.00
+		300418	0230	MRE002	RODAMIENTO 6213 2RS	UN	       20	       0	       0	        6,022.73	             0.00	            0.00
 		300422	0230	MRE002	RODAMIENTO 6218	UN	        6	       0	       0	        3,254.46	             0.00	            0.00
 		300430	0230	MRE002	RODAMIENTO 6300 2RS	UN	        9	       0	       0	          253.09	             0.00	            0.00
 		300431	0230	MRE002	RODAMIENTO 6301 2RS	UN	       18	       0	       0	          530.28	             0.00	            0.00
@@ -136,10 +135,8 @@
 		300471	0230	MRE001	NIPLE 1/4" CORRIDO INOX (TODO ROSCA)	UN	        2	       0	       0	           17.42	             0.00	            0.00
 		300473	0230	MRE002	RODAMIENTO 88649	UN	        5	       0	       0	          797.98	             0.00	            0.00
 		300476	0230	MRE002	RODAMIENTO AK-LM 501349/Q	UN	        1	       0	       0	          114.92	             0.00	            0.00
-		300486	0230	MRE002	RODAMIENTO CON CUNA No. 30308	UN	        1	       0	       0	          128.31	             0.00	            0.00
-		300486	0280	MRE002	RODAMIENTO CON CUNA No. 30308	UN	       19	       0	       0	        2,437.87	             0.00	            0.00
-		300488	0230	MRE002	RODAMIENTO CON CUNA No. 32210	UN	        1	       0	       0	          137.15	             0.00	            0.00
-		300488	0280	MRE002	RODAMIENTO CON CUNA No. 32210	UN	        8	       0	       0	        1,097.24	             0.00	            0.00
+		300486	0230	MRE002	RODAMIENTO CON CUNA No. 30308	UN	       20	       0	       0	        2,566.18	             0.00	            0.00
+		300488	0230	MRE002	RODAMIENTO CON CUNA No. 32210	UN	        9	       0	       0	        1,234.39	             0.00	            0.00
 		300489	0230	MRE002	ODAMIENTO CON CUNA No. 32303	UN	       14	       0	       0	        2,217.64	             0.00	            0.00
 		300500	0230	MRE002	RODAMIENTO GE 35 ES 2RS	UN	       10	       0	       0	        2,425.90	             0.00	            0.00
 		300514	0230	MRE002	RODAMIENTO No. 3994	UN	        2	       0	       0	          463.39	             0.00	            0.00
@@ -179,7 +176,7 @@
 		300657	0230	MRE003	RETENEDOR 323238	UN	        2	       0	       0	           16.00	             0.00	            0.00
 		300665	0230	MRE003	RETENEDOR 35*54*8	UN	        3	       0	       0	           40.15	             0.00	            0.00
 		300666	0230	MRE003	RETENEDOR 35X47X7	UN	        5	       0	       0	          129.87	             0.00	            0.00
-		300668	0230	MRE003	RETENEDOR 35*52*7	UN	       35	       0	       0	        1,037.05	             0.00	            0.00
+		300668	0230	MRE003	RETENEDOR 35*52*7	UN	       34	       0	       0	        1,007.42	             0.00	            0.00
 		300670	0230	MRE003	RETENEDOR 35*72*10 L1 MRE054	UN	        2	       0	       0	           80.22	             0.00	            0.00
 		300676	0230	MRE003	RETENEDOR 40*85*11	UN	        6	       0	       0	          322.00	             0.00	            0.00
 		300677	0230	MRE003	RETENEDOR 40*90*8	UN	        3	       0	       0	          358.92	             0.00	            0.00
@@ -235,7 +232,7 @@
 		301012	0230	MRE005	MANGUERA PUN 10 NEUMATICA	M	       90	       0	       0	        1,294.42	             0.00	            0.00
 		301013	0230	MRE005	MANGUERA NEUMATICA PUN 6 MM	M	      249	       0	       0	        2,363.44	             0.00	            0.00
 		301014	0230	MRE005	MANGUERA NEUMATICA PU 8 MM	M	       36	       0	       0	          585.00	             0.00	            0.00
-		301016	0230	MRE005	MANGUERA PUN-12 * 2 NEUMATICA	M	       64	       0	       0	        2,191.85	             0.00	            0.00
+		301016	0230	MRE005	MANGUERA PUN-12 * 2 NEUMATICA	M	       59	       0	       0	        2,020.61	             0.00	            0.00
 		301017	0230	MRE005	MANGUERA PUN-16X2.5 BL NEUMATICA	M	       13	       0	       0	          769.54	             0.00	            0.00
 		301018	0230	MRE005	MANGUITO QM-1/8-1/8	UN	       13	       0	       0	          249.86	             0.00	            0.00
 		301022	0230	MRE005	MANOMETRO 0-600PSI C/GLICE 1/4"INOX VERT	UN	        1	       0	       0	          312.50	             0.00	            0.00
@@ -251,7 +248,7 @@
 		301058	0230	MRE005	RACOR ACK-1/8-PK-3	UN	        4	       0	       0	          114.66	             0.00	            0.00
 		301061	0230	MRE005	RACOR ACK-3/8-PK-9	UN	        6	       0	       0	          339.54	             0.00	            0.00
 		301084	0230	MRE005	RACOR QS-1/2-12 RECTO	UN	        6	       0	       0	          281.97	             0.00	            0.00
-		301085	0230	MRE005	RACOR QS-1/2-16	UN	        7	       0	       0	          629.72	             0.00	            0.00
+		301085	0230	MRE005	RACOR QS-1/2-16	UN	        6	       0	       0	          539.76	             0.00	            0.00
 		301086	0230	MRE005	RACOR QS-1/4-10	UN	        8	       0	       0	          227.50	             0.00	            0.00
 		301087	0230	MRE005	RACOR QS-1/4-12 RECTO	UN	       27	       0	       0	          893.16	             0.00	            0.00
 		301088	0230	MRE005	RACOR QS-1/4-6 RECTO	UN	       11	       0	       0	          217.03	             0.00	            0.00
@@ -260,7 +257,7 @@
 		301092	0230	MRE005	RACOR QS-1/8-8 RECTO	UN	       16	       0	       0	          343.52	             0.00	            0.00
 		301094	0230	MRE005	RACOR QS-6	UN	       34	       0	       0	          806.31	             0.00	            0.00
 		301095	0230	MRE005	RACOR QS-8	UN	       18	       0	       0	          627.05	             0.00	            0.00
-		301097	0230	MRE005	RACOR QSL-1/2-12 CURVO	UN	        2	       0	       0	          163.66	             0.00	            0.00
+		301097	0230	MRE005	RACOR QSL-1/2-12 CURVO	UN	        1	       0	       0	           81.83	             0.00	            0.00
 		301098	0230	MRE005	RACOR QSL-1/4-10 CURVO	UN	       12	       0	       0	          550.20	             0.00	            0.00
 		301099	0230	MRE005	RACOR QSL-1/4-12 CURVO	UN	        6	       0	       0	          306.39	             0.00	            0.00
 		301100	0230	MRE005	RACOR QSL-1/4-6 CODO	UN	       13	       0	       0	          399.88	             0.00	            0.00
@@ -319,7 +316,7 @@
 		301420	0230	MRE007	SPROCKET NS815 25T45mm.REXNORD	UN	        7	       0	       0	        5,577.83	             0.00	            0.00
 		301422	0230	MRE007	SPROCKET NS881 25T REX 35mm.BIPARTIDO	UN	        5	       0	       0	        3,766.07	             0.00	            0.00
 		301433	0230	MRE008	ACTUADOR P/VALVULA 205993	UN	        3	       0	       0	          941.68	             0.00	            0.00
-		301680	0230	MRE011	ABRAZADERA 1 1/2" CASTIGADERA INOXIDABLE	UN	       14	       0	       0	          247.80	             0.00	            0.00
+		301680	0230	MRE011	ABRAZADERA 1 1/2" CASTIGADERA INOXIDABLE	UN	        4	       0	       0	           70.80	             0.00	            0.00
 		301681	0230	MRE011	ABRAZADERA 1 1/2" HANGER PENDULO	UN	       19	       0	       0	           61.79	             0.00	            0.00
 		301682	0230	MRE011	ABRAZADERA 1 1/2" UNISTRUD	UN	        4	       0	       0	           17.12	             0.00	            0.00
 		301683	0230	MRE011	ABRAZADERA HANGER HG 1 1/4 IN CLAMP	UN	       10	       0	       0	           30.40	             0.00	            0.00
@@ -339,12 +336,12 @@
 		301714	0230	MRE011	ADAPTADOR MACHO PVC 1/2"	UN	       12	       0	       0	           23.45	             0.00	            0.00
 		301715	0230	MRE011	ADAPTADOR MACHO 2" PVC	UN	       14	       0	       0	          106.40	             0.00	            0.00
 		301716	0230	MRE011	ADAPTADOR MACHO PVC 3/4"	UN	       12	       0	       0	           36.52	             0.00	            0.00
-		301718	0230	MRE011	LUBRICANTE WD-40     BOTE 11 ONZ	UN	       64	       0	       0	        2,702.86	             0.00	            0.00
+		301718	0230	MRE011	LUBRICANTE WD-40     BOTE 11 ONZ	UN	       61	       0	       0	        2,576.17	             0.00	            0.00
 		301720	0230	MRE011	FILTRO HIDRAULICO ROSCA NPT 1-1/4"	GLN	        1	       0	       0	        1,704.46	             0.00	            0.00
 		301727	0230	MRE011	ARGON EN CILINDRO	UN	        1	       0	       0	          750.35	             0.00	            0.00
 		301729	0230	MRE011	AVELLANADOR 1/2" A 45°	UN	        5	       0	       0	          133.90	             0.00	            0.00
 		301730	0230	MRE011	AVELLANADOR 1/4" A 1" 90° RECTO	UN	        2	       0	       0	          815.83	             0.00	            0.00
-		301731	0230	MRE011	AVELLANADOR 3/4" 45° RAIZ 1/2"	UN	        5	       0	       0	        2,883.72	             0.00	            0.00
+		301731	0230	MRE011	AVELLANADOR 3/4" 45° RAIZ 1/2"	UN	        4	       0	       0	        2,306.98	             0.00	            0.00
 		301744	0230	MRE011	BOQUILLA CORTE ACETILENO 6290-2	UN	        3	       0	       0	          175.63	             0.00	            0.00
 		301746	0230	MRE011	BROCA 8MM HSS	UN	       31	       0	       0	          166.97	             0.00	            0.00
 		301754	0230	MRE011	BROCA 1/4" COBALTO	UN	        6	       0	       0	          192.84	             0.00	            0.00
@@ -362,22 +359,22 @@
 		301783	0230	MRE011	BROCA 6MM. HSS	UN	       26	       0	       0	          430.41	             0.00	            0.00
 		301789	0230	MRE011	BROCA DE CENTRO No. 3	UN	       20	       0	       0	          571.40	             0.00	            0.00
 		301790	0230	MRE011	BROCA DE CENTRO No. 4	UN	       11	       0	       0	          454.12	             0.00	            0.00
-		301791	0230	MRE011	BROCA DE CENTRO No. 5	UN	        7	       0	       0	          312.48	             0.00	            0.00
+		301791	0230	MRE011	BROCA DE CENTRO No. 5	UN	        6	       0	       0	          267.84	             0.00	            0.00
 		301792	0230	MRE011	BROCHA DE CERDA 1"	UN	       54	       0	       0	          295.11	             0.00	            0.00
-		301794	0230	MRE011	BROCHA PLASTICO 2"	UN	       35	       0	       0	          187.59	             0.00	            0.00
-		301795	0230	MRE011	BROCHA PLASTICO 3"	UN	       35	       0	       0	          312.54	             0.00	            0.00
-		301796	0230	MRE011	BROCHA PLASTICO 4"	UN	        8	       0	       0	           92.88	             0.00	            0.00
+		301794	0230	MRE011	BROCHA PLASTICO 2"	UN	       27	       0	       0	          144.71	             0.00	            0.00
+		301795	0230	MRE011	BROCHA PLASTICO 3"	UN	       27	       0	       0	          241.10	             0.00	            0.00
+		301796	0230	MRE011	BROCHA PLASTICO 4"	UN	        3	       0	       0	           34.83	             0.00	            0.00
 		301797	0230	MGR055	BROCHA DE CERDA 5""	UN	        4	       0	       0	           90.31	             0.00	            0.00
 		301802	0230	MRE011	MEMB EPDM SILVER II PARA DIFUSOR 9 COM	UN	       42	       0	       0	       12,708.76	             0.00	            0.00
 		301804	0230	MRE011	BURIL DE COBALTO 1/2X1/2"	UN	        9	       0	       0	          520.74	             0.00	            0.00
 		301805	0230	MRE011	BURIL DE COBALTO 1/4X1/4"	UN	       18	       0	       0	          421.92	             0.00	            0.00
 		301814	0230	MRE011	CANDADO 40MM	UN	       26	       0	       0	        1,137.26	             0.00	            0.00
-		301818	0230	MRE011	CEPILLO DE ALAMBRE PLÁSTICO 30CM	UN	       23	       0	       0	          200.33	             0.00	            0.00
+		301818	0230	MRE011	CEPILLO DE ALAMBRE PLÁSTICO 30CM	UN	       22	       0	       0	          191.62	             0.00	            0.00
 		301819	0230	MRE011	CEPILLO DE ALAMBRE CIRCULAR	UN	       30	       0	       0	          401.25	             0.00	            0.00
 		301827	0230	MRE011	CHORRO 1/2" CON ROSCA	UN	       10	       0	       0	          684.53	             0.00	            0.00
 		301832	0230	MRE011	CINTA 2" SEÑALIZACION AMARILLA	UN	        5	       0	       0	          437.91	             0.00	            0.00
 		301833	0230	MRE011	CINTA 5" 30 PRECAUCION AMARILLA	UN	        5	       0	       0	          613.82	             0.00	            0.00
-		301834	0230	MRE011	CINTA DE AISLAR SCOTCH NO. 33	UN	       69	       0	       0	        2,468.78	             0.00	            0.00
+		301834	0230	MRE011	CINTA DE AISLAR SCOTCH NO. 33	UN	       68	       0	       0	        2,433.00	             0.00	            0.00
 		301835	0230	MRE011	CINTA DE ALUMINIO 2"" AUTOADHESIVA	UN	       16	       0	       0	        1,225.01	             0.00	            0.00
 		301837	0230	MRE011	CINTA PLASTICA DE "PELIGRO" AMARILLA	UN	        3	       0	       0	          254.48	             0.00	            0.00
 		301845	0230	MRE011	CODO 3" 90° H.N. ROSCABLE	UN	        1	       0	       0	          162.20	             0.00	            0.00
@@ -397,19 +394,19 @@
 		301880	0230	MRE011	CODO 3/4" 90° A.INOX	UN	       24	       0	       0	          411.60	             0.00	            0.00
 		301881	0230	MRE011	CODO 3/4" 90º H.G.	UN	        6	       0	       0	           77.52	             0.00	            0.00
 		301901	0230	MRE011	COPLA 1" H.G.	UN	        3	       0	       0	           34.92	             0.00	            0.00
-		301903	0230	MRE011	COPLA 1/2" H.G.	UN	       32	       0	       0	          163.69	             0.00	            0.00
+		301903	0230	MRE011	COPLA 1/2" H.G.	UN	       31	       0	       0	          158.57	             0.00	            0.00
 		301904	0230	MRE011	COPLA 1/2" PVC	UN	       15	       0	       0	           26.79	             0.00	            0.00
 		301905	0230	MRE011	COPLA 1/4" A.INOX	UN	        6	       0	       0	           63.83	             0.00	            0.00
 		301908	0230	MRE011	COPLA 2" H.G.	UN	       10	       0	       0	          193.80	             0.00	            0.00
 		301910	0230	MRE011	COPLA 3/4" A.INOX	UN	        6	       0	       0	          141.97	             0.00	            0.00
 		301912	0230	MRE011	COPLA 3/4" PVC	UN	       10	       0	       0	           16.14	             0.00	            0.00
-		301930	0230	MRE011	DISCO 5" PARA PULIR	UN	       19	       0	       0	          268.26	             0.00	            0.00
+		301930	0230	MRE011	DISCO 5" PARA PULIR	UN	       16	       0	       0	          225.90	             0.00	            0.00
 		301932	0230	MRE011	DISCO 9" PARA CORTE	UN	        2	       0	       0	           44.66	             0.00	            0.00
 		301933	0230	MRE011	DISCO 9" PARA PULIR	UN	        2	       0	       0	           61.56	             0.00	            0.00
 		301936	0230	MRE011	ELECTRODO 1/8" 6011	UN	       10	       0	       0	          158.50	             0.00	            0.00
 		301937	0230	MRE011	ELECTRODO 1/8" 6013 PUNTO CAFE	LB	        7	       0	       0	           95.99	             0.00	            0.00
 		301938	0230	MRE011	ELECTRODO 1/8" 7018	LB	       12	       0	       0	          160.35	             0.00	            0.00
-		301939	0230	MRE011	ELECTRODO 1/8" A. INOX. UTP 65	LB	        7	       0	       0	        1,621.37	             0.00	            0.00
+		301939	0230	MRE011	ELECTRODO 1/8" A. INOX. UTP 65	LB	        6	       0	       0	        1,389.75	             0.00	            0.00
 		301940	0230	MRE011	ELECTRODO 1/8" HIERRO FUNDIDO	LB	       19	       0	       0	        4,427.76	             0.00	            0.00
 		301941	0230	MRE011	ELECTRODO 1/8" UTP 312	LB	       24	       0	       0	        1,975.85	             0.00	            0.00
 		301942	0230	MRE011	ELECTRODO 3/32 UTP 312	LB	       15	       0	       0	        2,148.69	             0.00	            0.00
@@ -417,7 +414,7 @@
 		301944	0230	MRE011	ELECTRODO PUNTO CAFÉ 3/32" 6013	LB	       50	       0	       0	          708.46	             0.00	            0.00
 		301945	0230	MRE011	ELECTRODO 3/32" 7018	LB	        9	       0	       0	          151.55	             0.00	            0.00
 		301946	0230	MRE011	ELECTRODO 3/32" ACERO INOX UTP65	LB	        6	       0	       0	        1,473.24	             0.00	            0.00
-		301961	0230	MRE011	ESPAGUETI PARA ORING 1/4"	TF	       21	       0	       0	        2,857.84	             0.00	            0.00
+		301961	0230	MRE011	ESPAGUETI PARA ORING 1/4"	TF	       18	       0	       0	        2,449.58	             0.00	            0.00
 		301962	0230	MRE011	ESPAGUETI PARA ORING 4MM	TF	       20	       0	       0	          327.38	             0.00	            0.00
 		301967	0230	MRE011	ESTOPA 1/2" TEFLONADA	TF	       15	       0	       0	          468.75	             0.00	            0.00
 		301969	0230	MRE011	ESTOPA 1/8" GRAFITADA	TF	       34	       0	       0	          263.50	             0.00	            0.00
@@ -426,13 +423,14 @@
 		302023	0230	MRE011	FRESA 1/4" 4 FILOS HSS	UN	       15	       0	       0	        1,473.11	             0.00	            0.00
 		302024	0230	MRE011	FRESA 1/8" 4 FILOS HSS	UN	       15	       0	       0	        1,159.55	             0.00	            0.00
 		302026	0230	MRE011	FRESA 14MM 4 FILOS HSS	UN	       20	       0	       0	        5,535.80	             0.00	            0.00
-		302029	0230	MRE011	FRESA 3/16" 2 FILOS HSS	UN	        3	       0	       0	          294.64	             0.00	            0.00
+		302029	0230	MRE011	FRESA 3/16" 2 FILOS HSS	UN	        2	       0	       0	          196.43	             0.00	            0.00
 		302030	0230	MRE011	FRESA 3/16" 4 FILOS HSS	UN	        4	       0	       0	          340.00	             0.00	            0.00
 		302033	0230	MRE011	FRESA 5/16" 2 FILOS HSS	UN	        9	       0	       0	          883.87	             0.00	            0.00
+		302034	0230	MRE011	FRESA 5/16" 4 FILOS HSS	UN	       15	       0	       0	        1,473.15	             0.00	            0.00
 		302062	0230	MRE011	JABON ORANGE TOUGH P/MANOS	GLN	        5	       0	       0	          948.62	             0.00	            0.00
 		302085	0230	MRE011	LIJA DE AGUA No. 100	UN	       41	       0	       0	          144.11	             0.00	            0.00
-		302091	0230	MRE011	LIJA DE AGUA No. 400	UN	      143	       0	       0	          379.01	             0.00	            0.00
-		302094	0230	MRE011	LIJA DE AGUA No. 80	UN	       31	       0	       0	          189.21	             0.00	            0.00
+		302091	0230	MRE011	LIJA DE AGUA No. 400	UN	      142	       0	       0	          376.36	             0.00	            0.00
+		302094	0230	MRE011	LIJA DE AGUA No. 80	UN	       29	       0	       0	          177.00	             0.00	            0.00
 		302095	0230	MRE011	LIJA DE ESMERIL No. 80	UN	       77	       0	       0	          445.49	             0.00	            0.00
 		302097	0230	MRE011	LIMPIA CONTACTO ELECTRONICO	UN	       22	       0	       0	        6,458.18	             0.00	            0.00
 		302111	0230	MRE011	MACHUELO 3/16" NC	UN	        4	       0	       0	          119.06	             0.00	            0.00
@@ -444,8 +442,8 @@
 		302140	0230	MRE011	MANGUERA TAYGON 1 1/2" SANITA-RIA	TF	      100	       0	       0	        5,312.50	             0.00	            0.00
 		302141	0230	MRE011	MANGUERA TAYGON 1" SANI. 300 PSI	TF	       80	       0	       0	          290.50	             0.00	            0.00
 		302152	0230	MRE011	NEOPRENO ¼" CON LONA	UN	        1	       0	       0	        2,107.15	             0.00	            0.00
-		302155	0230	MRE011	NIPLE 1/2" * 5" H.G.	UN	        6	       0	       0	           53.58	             0.00	            0.00
-		302156	0230	MRE011	NIPLE 1/4" * 5" H.G.	UN	        6	       0	       0	           67.02	             0.00	            0.00
+		302155	0230	MRE011	NIPLE 1/2" * 5" H.G.	UN	        3	       0	       0	           26.79	             0.00	            0.00
+		302156	0230	MRE011	NIPLE 1/4" * 5" H.G.	UN	        3	       0	       0	           33.51	             0.00	            0.00
 		302158	0230	MRE011	NIPLE 3/4" * 3" A.INOX	UN	       23	       0	       0	          513.36	             0.00	            0.00
 		302159	0230	MRE011	NIPLE 3/4" * 5" H.G.	UN	        8	       0	       0	           74.42	             0.00	            0.00
 		302161	0230	MRE011	NIPLE 1/2" * 4" H.N. CORRIDO	UN	       17	       0	       0	          151.81	             0.00	            0.00
@@ -457,7 +455,7 @@
 		302208	0230	MRE011	PISTOLA PARA CARTUCHO SILICONE	UN	        1	       0	       0	           71.43	             0.00	            0.00
 		302219	0230	MRE011	PLANCHA DE HULE SANITARIO 1/4"	UN	        4	       0	       0	       13,928.58	             0.00	            0.00
 		302224	0230	MRE011	REDUCIDOR BUSHING 1" A 1/2" H.G.	UN	       25	       0	       0	          205.93	             0.00	            0.00
-		302229	0230	MRE011	REDUCIDOR BUSHING 1/2" A 1/4" H.G.	UN	       10	       0	       0	           62.50	             0.00	            0.00
+		302229	0230	MRE011	REDUCIDOR BUSHING 1/2" A 1/4" H.G.	UN	        7	       0	       0	           43.75	             0.00	            0.00
 		302234	0230	MRE011	REDUCIDOR BUSHING 1 1/2" A 1" H.G.	UN	        3	       0	       0	           50.90	             0.00	            0.00
 		302239	0230	MRE011	UNION REDUCTOR BUSHING HG 2IN X 1 1/2IN	UN	       15	       0	       0	          334.95	             0.00	            0.00
 		302245	0230	MRE011	REDUCCION BUSHING INOX 3/4 - 1/2 NPT	UN	       24	       0	       0	          446.40	             0.00	            0.00
@@ -471,7 +469,7 @@
 		302300	0230	MRE011	SEGURO EXTERIOR 33mm.	UN	        2	       0	       0	           34.20	             0.00	            0.00
 		302319	0230	MRE011	SEGURO INTERNO 45mm HIERRO NEGRO	UN	       10	       0	       0	          518.51	             0.00	            0.00
 		302320	0230	MRE011	SEGURO INTERNO 55 MM INOXIDABLE	UN	        2	       0	       0	          593.57	             0.00	            0.00
-		302326	0230	MRE011	SELLADOR ADHESIVO 609-31 LOCTITE VERDE	UN	        2	       0	       0	          534.83	             0.00	            0.00
+		302326	0230	MRE011	SELLADOR ADHESIVO 609-31 LOCTITE VERDE	UN	        1	       0	       0	          267.41	             0.00	            0.00
 		302329	0230	MRE011	SELLO MECANICO 1 1/2" PAC SEAL	UN	       15	       0	       0	        2,343.85	             0.00	            0.00
 		302330	0230	MRE011	SELLO MECANICO 1-1/4IN	UN	       20	       0	       0	        2,321.42	             0.00	            0.00
 		302331	0230	MRE011	SELLO MECANICO 1 1/8"	UN	       18	       0	       0	        1,607.13	             0.00	            0.00
@@ -482,8 +480,8 @@
 		302338	0230	MRE011	SELLO MECANICO 5/8IN	UN	       15	       0	       0	          950.05	             0.00	            0.00
 		302339	0230	MRE011	SELLO MECANICO 7/8"	UN	        4	       0	       0	          321.43	             0.00	            0.00
 		302343	0230	MRE011	SIERRA ACERO PLATA 18T 12"	UN	       34	       0	       0	          227.80	             0.00	            0.00
-		302345	0280	MRE011	SILICONE CLARO 66BR (LOCTITE)	UN	       50	       0	       0	        1,250.00	             0.00	            0.00
-		302347	0280	MRE011	SILICONE ROJO 26BR (LOCTITE)	UN	       50	       0	       0	        1,250.00	             0.00	            0.00
+		302345	0230	MRE011	SILICONE CLARO 66BR (LOCTITE)	UN	       50	       0	       0	        1,250.00	             0.00	            0.00
+		302347	0230	MRE011	SILICONE ROJO 26BR (LOCTITE)	UN	       47	       0	       0	        1,175.00	             0.00	            0.00
 		302356	0230	MRE011	TAPON HEMBRA 1/2" PVC	UN	        3	       0	       0	           12.07	             0.00	            0.00
 		302360	0230	MRE011	TAPON HEMBRA 1" PVC	UN	        7	       0	       0	           16.64	             0.00	            0.00
 		302370	0230	MRE011	TAPON MACHO 1" PVC	UN	        3	       0	       0	           29.90	             0.00	            0.00
@@ -501,7 +499,7 @@
 		302406	0230	MRE011	TE 2" A. INOX ROSCADA	UN	        2	       0	       0	          341.04	             0.00	            0.00
 		302410	0230	MRE011	TE 3/4" PVC	UN	        5	       0	       0	            9.89	             0.00	            0.00
 		302412	0230	MRE011	TE 3/4" H.G.	UN	       10	       0	       0	           66.95	             0.00	            0.00
-		302416	0230	MRE011	TEFLON EN CINTA 1/2"	UN	      125	       0	       0	          211.03	             0.00	            0.00
+		302416	0230	MRE011	TEFLON EN CINTA 1/2"	UN	      108	       0	       0	          182.33	             0.00	            0.00
 		302417	0230	MRE011	TEFLON EN PASTA 59231 LOCTITE 50 ML	UN	       23	       0	       0	        4,057.66	             0.00	            0.00
 		302445	0230	MRE011	UNION UNIVERSAL 1 1/2" A.INOX	UN	        2	       0	       0	          291.12	             0.00	            0.00
 		302447	0230	MRE011	UNION UNIVERSAL 1 1/2" H.G.	UN	        4	       0	       0	          340.01	             0.00	            0.00
@@ -519,7 +517,7 @@
 		302467	0230	MRE011	VALVULA 1 1/2" DE BOLA HIERRO NEGRO	UN	        3	       0	       0	        1,212.05	             0.00	            0.00
 		302470	0230	MRE011	VALVULA 1" DE VAPOR 150PSI. 49	UN	        2	       0	       0	          241.06	             0.00	            0.00
 		302471	0230	MRE011	TEE PVC DE 1/2"	UN	       20	       0	       0	           49.20	             0.00	            0.00
-		302472	0230	MRE011	VALVULA 1/2" DE BOLA ACERO INOXIDABLE	UN	       21	       0	       0	        1,312.50	             0.00	            0.00
+		302472	0230	MRE011	VALVULA 1/2" DE BOLA ACERO INOXIDABLE	UN	       18	       0	       0	        1,125.00	             0.00	            0.00
 		302475	0230	MRE011	VALVULA 2" DE BOLA ACERO INOXIDABLE	UN	       21	       0	       0	        6,681.00	             0.00	            0.00
 		302477	0230	MRE011	LLAVE DE PASO GALVANIZADAS 1/2	UN	       21	       0	       0	        1,192.05	             0.00	            0.00
 		302479	0230	MRE011	VALVULA BOLA 1/2" PVC	UN	        1	       0	       0	           10.71	             0.00	            0.00
@@ -537,9 +535,9 @@
 		302575	0230	MRE012	BATERIA 1.5 V TIPO "D" GRANDE	UN	       48	       0	       0	          853.28	             0.00	            0.00
 		302576	0230	MRE012	BATERIA 3.6 V P/SIMATIC 100 U SIEMENS	UN	        3	       0	       0	        2,441.07	             0.00	            0.00
 		302577	0230	MRE012	BATERIA 9V CUADRADA	UN	       15	       0	       0	          417.98	             0.00	            0.00
-		302578	0230	MRE012	BATERIA ALCALINA DOBLE AA	UN	       97	       0	       0	          687.72	             0.00	            0.00
+		302578	0230	MRE012	BATERIA ALCALINA DOBLE AA	UN	       17	       0	       0	          120.53	             0.00	            0.00
 		302579	0230	MRE012	BATERIA ALCALINA TIPO "C" 1.5V	UN	       16	       0	       0	          236.71	             0.00	            0.00
-		302580	0230	MRE012	BATERIA ALCALINA TRIPLE AAA ENERGIZER	UN	      136	       0	       0	        1,021.62	             0.00	            0.00
+		302580	0230	MRE012	BATERIA ALCALINA TRIPLE AAA ENERGIZER	UN	      128	       0	       0	          961.52	             0.00	            0.00
 		302583	0230	MRE012	BATERIA RECARG. 4.8VDC /270MAH /CR-P2 6V	UN	        3	       0	       0	          941.77	             0.00	            0.00
 		302599	0230	MRE012	BOBINA 120V. 60HZ DANFOSS	UN	        2	       0	       0	        1,419.63	             0.00	            0.00
 		302606	0230	MRE012	BOBINA 24VDC MSFG FESTO	UN	        3	       0	       0	          750.41	             0.00	            0.00
@@ -550,7 +548,7 @@
 		302659	0230	MRE012	CAJA CUADRADA 4X4IN /TAPADERA	UN	       14	       0	       0	          151.02	             0.00	            0.00
 		302661	0230	MRE012	CAJA DE REGISTRO 4*6*6	UN	        2	       0	       0	           50.36	             0.00	            0.00
 		302674	0230	MRE012	CINCHO PLASTICO 8"	UN	    3,700	       0	       0	          642.41	             0.00	            0.00
-		302675	0230	MRE012	CINTA PARA AISLAR No.23 SCOTCH 3M VULCAN	UN	       14	       0	       0	        2,263.59	             0.00	            0.00
+		302675	0230	MRE012	CINTA PARA AISLAR No.23 SCOTCH 3M VULCAN	UN	       13	       0	       0	        2,101.90	             0.00	            0.00
 		302677	0230	MRE012	CINTA REFLECTIVA	UN	        2	       0	       0	        1,039.14	             0.00	            0.00
 		302686	0230	MRE012	CONDULET LL 1 1/2"	UN	        2	       0	       0	          105.46	             0.00	            0.00
 		302688	0230	MRE012	CONDULET LL 1/2"	UN	        4	       0	       0	           47.00	             0.00	            0.00
@@ -567,7 +565,7 @@
 		302728	0230	MRE012	CONECTOR RECTO LT 3/4"	UN	        6	       0	       0	           49.56	             0.00	            0.00
 		302731	0230	MRE012	CONECTOR TERMINAL CHUCHO P/CAB 1/0	UN	       32	       0	       0	          268.80	             0.00	            0.00
 		302734	0230	MRE012	CONECTOR TUBO DUCTO 1/2"	UN	        6	       0	       0	           12.21	             0.00	            0.00
-		302737	0230	MRE012	CONTACTO AUXILIAR 3RH1921-1DA11	UN	        8	       0	       0	          501.22	             0.00	            0.00
+		302737	0230	MRE012	CONTACTO AUXILIAR 3RH1921-1DA11	UN	        7	       0	       0	          438.57	             0.00	            0.00
 		302741	0230	MRE012	CONTACTOR 3RT1026 1AP00 SERIE SIRIUS	UN	        2	       0	       0	          937.28	             0.00	            0.00
 		302744	0230	MRE012	CONTACTOR 3RT1036-1AK60 110V	UN	        1	       0	       0	        1,182.53	             0.00	            0.00
 		302751	0230	MRE012	CONTACTOR 3TF42 BOB. 110V 3RT1025-1AK60	UN	       12	       0	       0	        4,500.84	             0.00	            0.00
@@ -579,7 +577,7 @@
 		302805	0230	MRE012	COPLA ELECTRICA 1/2"	UN	        2	       0	       0	           72.20	             0.00	            0.00
 		302806	0230	MRE012	COPLA ELECTRICA 2"	UN	       30	       0	       0	           17.25	             0.00	            0.00
 		302825	0230	MRE012	ESPIGA TRIFASICA 250V 50A AGUILA	UN	        2	       0	       0	           56.59	             0.00	            0.00
-		302827	0230	MRE012	ESPIGA TIPO PENDULO 110 VOLTIOS POL.	UN	       21	       0	       0	          150.14	             0.00	            0.00
+		302827	0230	MRE012	ESPIGA TIPO PENDULO 110 VOLTIOS POL.	UN	       20	       0	       0	          142.99	             0.00	            0.00
 		302842	0230	MRE012	FLIPON 1*20 SIEMENS	UN	        1	       0	       0	           42.94	             0.00	            0.00
 		302844	0230	MRE012	FLIPON 2*50 AMP. SIEMENS	UN	        3	       0	       0	          329.26	             0.00	            0.00
 		302850	0230	MRE012	FLIPON BIPOLAR 20 AMP.	UN	        3	       0	       0	          329.92	             0.00	            0.00
@@ -612,19 +610,18 @@
 		303101	0230	MRE012	PULSADOR VERDE LUMINOSO E-991-00-030-1	UN	       15	       0	       0	        4,080.00	             0.00	            0.00
 		303102	0230	MRE012	PULSADOR ROJO 110V SIEMEMS COMPLETO	UN	        2	       0	       0	          491.07	             0.00	            0.00
 		303113	0230	MRE012	REFLECTOR PARA INTEMPERIE 110 VAC	UN	       10	       0	       0	        5,187.50	             0.00	            0.00
-		303114	0230	MRE012	REGLETA DE 6 ENTRADAS	UN	        4	       0	       0	          196.44	             0.00	            0.00
+		303114	0230	MRE012	REGLETA DE 6 ENTRADAS	UN	        3	       0	       0	          147.33	             0.00	            0.00
 		303151	0230	MRE012	RIEL 35MM P/BORNERAS/CONTACTORES	M	        4	       0	       0	           93.18	             0.00	            0.00
 		303165	0230	MRE012	SENSOR DE PROXIMIDAD SMEO-01LED-24	UN	        2	       0	       0	        2,279.64	             0.00	            0.00
 		303179	0230	MRE012	SENSOR INDUCTIVO CILIN.18mm.PNP24VDS XS1	UN	        4	       0	       0	        2,469.27	             0.00	            0.00
 		303181	0230	MRE012	SENSOR INDUCTIVO CILIND.30mm.PNP10-30VDC	UN	        4	       0	       0	        2,214.26	             0.00	            0.00
 		303212	0230	MRE012	STOP TIPO HONGO ROJO	UN	       16	       0	       0	        4,868.47	             0.00	            0.00
-		303219	0230	MRE012	TAPADERA PARA TOMACORRIENTE	UN	        3	       0	       0	           25.96	             0.00	            0.00
 		303273	0230	MRE012	TERMINAL MACHO AISL.C-63-1203 16-14AWG	UN	       81	       0	       0	          115.83	             0.00	            0.00
 		303310	0230	MRE012	TIMBRE DE CAMPANA 110V.	UN	        2	       0	       0	          263.53	             0.00	            0.00
-		303317	0230	MRE012	TOMACORRIENTE TIPO PENDULO 110V	UN	       18	       0	       0	          192.96	             0.00	            0.00
+		303317	0230	MRE012	TOMACORRIENTE TIPO PENDULO 110V	UN	       17	       0	       0	          182.24	             0.00	            0.00
 		303331	0230	MRE012	TUBO DUCTO 1/2"	TF	       40	       0	       0	          258.10	             0.00	            0.00
 		303366	0230	MRE012	VENTILADOR 120V.TIPO PANEL	UN	        2	       0	       0	          274.00	             0.00	            0.00
-		303370	0230	MRE012	VENTILADOR TIPO PANEL 220V. 60HZ 40W	UN	        4	       0	       0	       10,444.73	             0.00	            0.00
+		303370	0230	MRE012	VENTILADOR TIPO PANEL 220V. 60HZ 40W	UN	        3	       0	       0	        7,833.55	             0.00	            0.00
 		303372	0230	MRE012	VUELTA 1 1/2" CONDUIT	M	        2	       0	       0	          108.76	             0.00	            0.00
 		303374	0230	MRE013	CASTIGADOR C/CUADRADA 3/8" *1 1/4" INOX	UN	        5	       0	       0	           53.55	             0.00	            0.00
 		303375	0230	MRE013	CASTIGADOR ALLEN 6 * 20 MM H.N.	UN	       41	       0	       0	           16.85	             0.00	            0.00
@@ -657,12 +654,11 @@
 		303413	0230	MRE013	GRASERA ESCUADRA 1/4" A 90º	UN	       10	       0	       0	          116.31	             0.00	            0.00
 		303415	0230	MRE013	GRASERA ESCUADRA 3/8" A 90º INOXIDABLE	UN	        4	       0	       0	           58.24	             0.00	            0.00
 		303417	0230	MRE013	GRASERA RECTA 1/4" NPT	UN	       64	       0	       0	          611.90	             0.00	            0.00
-		303418	0230	MRE013	GRASERA RECTA 1/8" NPT INOXIDABLE	UN	        2	       0	       0	          250.96	             0.00	            0.00
-		303418	0280	MRE013	GRASERA RECTA 1/8" NPT INOXIDABLE	UN	        4	       0	       0	          501.91	             0.00	            0.00
+		303418	0230	MRE013	GRASERA RECTA 1/8" NPT INOXIDABLE	UN	        6	       0	       0	          752.87	             0.00	            0.00
 		303419	0230	MRE013	GRASERA RECTA 5/16" NPT	UN	        4	       0	       0	           16.04	             0.00	            0.00
 		303420	0230	MRE013	PERNO DE ANCLAJE 1/2" * 3" INOX	UN	       40	       0	       0	        2,257.19	             0.00	            0.00
 		303421	0230	MRE013	PERNO DE ANCLAJE 3/8" * 3" INOXIDABLE	UN	       76	       0	       0	        2,578.68	             0.00	            0.00
-		303422	0230	MRE013	PERNO DE ANCLAJE 5/8" * 3 1/2"	UN	       23	       0	       0	          155.37	             0.00	            0.00
+		303422	0230	MRE013	PERNO DE ANCLAJE 5/8" * 3 1/2"	UN	       22	       0	       0	          148.61	             0.00	            0.00
 		303432	0230	MRE013	PIN EXPANSION 6 * 26 MM INOX	UN	       11	       0	       0	           79.27	             0.00	            0.00
 		303435	0230	MRE013	REMACHE ALUMINIO 3/16 TIPO POP	UN	      177	       0	       0	           40.90	             0.00	            0.00
 		303438	0230	MRE013	ROLDANA DE PRESION 1 /4" INOX	UN	       78	       0	       0	           42.12	             0.00	            0.00
@@ -671,7 +667,7 @@
 		303443	0230	MRE013	ROLDANA DE PRESION 16MM. INOX.	UN	       11	       0	       0	           28.18	             0.00	            0.00
 		303444	0230	MRE013	ROLDANA DE PRESION 3/16" INOXIDABLE	UN	      101	       0	       0	           45.45	             0.00	            0.00
 		303445	0230	MRE013	ROLDANA DE PRESION 3/8" INOX	UN	       63	       0	       0	           81.27	             0.00	            0.00
-		303448	0230	MRE013	ROLDANA DE PRESION 5/16" INOX	UN	       15	       0	       0	            9.17	             0.00	            0.00
+		303448	0230	MRE013	ROLDANA DE PRESION 5/16" INOX	UN	      415	       0	       0	          117.17	             0.00	            0.00
 		303450	0230	MRE013	ROLDANA DE PRESION 5/8" INOX	UN	        9	       0	       0	           12.80	             0.00	            0.00
 		303451	0230	MRE013	ROLDANA DE PRESION 6MM INOX	UN	       84	       0	       0	           45.36	             0.00	            0.00
 		303452	0230	MRE013	ROLDANA DE PRESION 8MM INOX	UN	      395	       0	       0	           72.63	             0.00	            0.00
@@ -682,8 +678,8 @@
 		303459	0230	MRE013	ROLDANA PLANA 16MM INOX.	UN	       66	       0	       0	          254.39	             0.00	            0.00
 		303460	0230	MRE013	ROLDANA PLANA 3/16" INOXIDABLE	UN	      382	       0	       0	           40.23	             0.00	            0.00
 		303461	0230	MRE013	ROLDANA PLANA 3/4" INOX	UN	      190	       0	       0	          323.00	             0.00	            0.00
-		303462	0230	MRE013	ROLDANA PLANA 3/8" INOXIDABLE	UN	      296	       0	       0	           84.96	             0.00	            0.00
-		303463	0230	MRE013	ROLDANA PLANA 5/16" INOXIDABLE	UN	       71	       0	       0	           19.27	             0.00	            0.00
+		303462	0230	MRE013	ROLDANA PLANA 3/8" INOXIDABLE	UN	      294	       0	       0	           84.39	             0.00	            0.00
+		303463	0230	MRE013	ROLDANA PLANA 5/16" INOXIDABLE	UN	       69	       0	       0	           18.73	             0.00	            0.00
 		303464	0230	MRE013	ROLDANA PLANA 5/8" INOXIDABLE	UN	      134	       0	       0	          101.84	             0.00	            0.00
 		303465	0230	MRE013	ROLDANA PLANA 6MM INOX.	UN	       33	       0	       0	           23.76	             0.00	            0.00
 		303466	0230	MRE013	ROLDANA PLANA 8MM INOX.	UN	       62	       0	       0	           55.69	             0.00	            0.00
@@ -719,9 +715,9 @@
 		303524	0230	MRE013	TORNILLO C/PLANA ALLEN 3/8" * 1"	UN	       12	       0	       0	          113.94	             0.00	            0.00
 		303526	0230	MRE013	TORNILLO ALLEN 3/8" * 2" INOXIDABLE	UN	       50	       0	       0	          132.00	             0.00	            0.00
 		303528	0230	MRE013	TORNILLO ALLEN 3/8" * 3/4" INOXIDABLE	UN	       19	       0	       0	           46.22	             0.00	            0.00
-		303530	0230	MRE013	TORNILLO ALLEN 4 * 40MM INOX R/C	UN	       10	       0	       0	            4.10	             0.00	            0.00
+		303530	0230	MRE013	TORNILLO ALLEN 4 * 40MM INOX R/C	UN	      209	       0	       0	        2,673.69	             0.00	            0.00
 		303531	0230	MRE013	TORNILLO ALLEN 4 * 8MM INOX	UN	      103	       0	       0	          208.70	             0.00	            0.00
-		303533	0230	MRE013	TORNILLO ALLEN 5 * 25MM INOX.	UN	       84	       0	       0	          192.36	             0.00	            0.00
+		303533	0230	MRE013	TORNILLO ALLEN 5 * 25MM INOX.	UN	       64	       0	       0	          146.56	             0.00	            0.00
 		303534	0230	MRE013	TORNILLO ALLEN 5 * 40MM INOX. R/C	UN	       61	       0	       0	        1,393.34	             0.00	            0.00
 		303537	0230	MRE013	TORNILLO ALLEN 5 * 60MM INOX	UN	       41	       0	       0	          446.67	             0.00	            0.00
 		303538	0230	MRE013	TORNILLO ALLEN 5/16 * 1 1/4" INOXIDABLE	UN	       26	       0	       0	           64.93	             0.00	            0.00
@@ -736,7 +732,7 @@
 		303553	0230	MRE013	TORNILLO C/PLANA ALLEN 6 * 20MM INOX	UN	       49	       0	       0	           87.68	             0.00	            0.00
 		303554	0230	MRE013	TORNILLO ALLEN 6 * 20MM H.N. GRADO 12.9	UN	        6	       0	       0	            2.44	             0.00	            0.00
 		303556	0230	MRE013	TORNILLO C/PLANA ALLEN 6 * 30MM INOX	UN	       87	       0	       0	           77.35	             0.00	            0.00
-		303557	0230	MRE013	TORNILLO ALLEN 6 * 80MM INOX R/C	UN	       17	       0	       0	          564.74	             0.00	            0.00
+		303557	0230	MRE013	TORNILLO ALLEN 6 * 80MM INOX R/C	UN	       15	       0	       0	          498.30	             0.00	            0.00
 		303560	0230	MRE013	TORNILLO ALLEN 8 * 25MM INOX	UN	       74	       0	       0	          258.89	             0.00	            0.00
 		303561	0230	MRE013	TORNILLO ALLEN 8 * 40MM INOX.	UN	       30	       0	       0	          163.80	             0.00	            0.00
 		303562	0230	MRE013	TORNILLO ALLEN 8 * 50MM INOX	UN	       16	       0	       0	          165.64	             0.00	            0.00
@@ -745,8 +741,7 @@
 		303568	0230	MRE013	TORNILLO ALLEN 8 * 35M INOX 8893B-28	UN	       29	       0	       0	          117.74	             0.00	            0.00
 		303574	0230	MRE013	TORNILLO AUTORROSCABLE 1/4" * 1" INOX	UN	      402	       0	       0	          787.92	             0.00	            0.00
 		303576	0230	MRE013	TORNILLO AUTORROSCABLE 3/16 * 1/2 INOX	UN	      109	       0	       0	           92.65	             0.00	            0.00
-		303577	0230	MRE013	TORNILLO AUTORROSCABLE 1/4" * 1" INOX	UN	       50	       0	       0	           88.45	             0.00	            0.00
-		303577	0280	MRE013	TORNILLO AUTORROSCABLE 1/4" * 1" INOX	UN	      500	       0	       0	          884.55	             0.00	            0.00
+		303577	0230	MRE013	TORNILLO AUTORROSCABLE 1/4" * 1" INOX	UN	      550	       0	       0	          973.00	             0.00	            0.00
 		303581	0230	MRE013	TORNILLO AVELLANADO 3/8" * 1 1/2" INOX.	UN	       46	       0	       0	          384.94	             0.00	            0.00
 		303582	0230	MRE013	TORNILLO AVELLANADO 5/16" * 1 1/2"	UN	       34	       0	       0	          153.76	             0.00	            0.00
 		303599	0230	MRE013	TORNILLO C/PLANA 5 * 25MM INOX CASTIGAD	UN	       70	       0	       0	          444.15	             0.00	            0.00
@@ -768,7 +763,7 @@
 		303663	0230	MRE013	TORNILLO HEX. 3/16" * 1" INOX	UN	       55	       0	       0	          195.25	             0.00	            0.00
 		303667	0230	MRE013	TORNILLO HEX. 3/8" * 3" INOXIDABLE	UN	       54	       0	       0	          301.89	             0.00	            0.00
 		303669	0230	MRE013	TORNILLO HEX. 3/8" * 1 1/2" INOX.	UN	       54	       0	       0	          265.03	             0.00	            0.00
-		303672	0230	MRE013	TORNILLO HEX. 3/8" * 1" INOX.	UN	       52	       0	       0	          156.52	             0.00	            0.00
+		303672	0230	MRE013	TORNILLO HEX. 3/8" * 1" INOX.	UN	       50	       0	       0	          150.50	             0.00	            0.00
 		303674	0230	MRE013	TORNILLO HEX. 3/8" * 1/2" INOXIDABLE	UN	       17	       0	       0	           49.89	             0.00	            0.00
 		303675	0230	MRE013	TORNILLO HEX. 3/8" * 2 1/2" INOX R/C	UN	       28	       0	       0	          199.00	             0.00	            0.00
 		303677	0230	MRE013	TORNILLO HEX. 3/8" * 2" INOXIDABLE	UN	        7	       0	       0	           52.27	             0.00	            0.00
@@ -787,7 +782,7 @@
 		303716	0230	MRE013	TORNILLO HEXAGONAL 10 * 20MM INOX	UN	       19	       0	       0	          131.79	             0.00	            0.00
 		303717	0230	MRE013	TORNILLO HEXAGONAL 10 * 25MM INOX	UN	      209	       0	       0	          603.35	             0.00	            0.00
 		303719	0230	MRE013	TORNILLO HEXAGONAL 12 * 30MM INOX	UN	       28	       0	       0	          123.32	             0.00	            0.00
-		303723	0230	MRE013	TORNILLO HEXAGONAL 4 * 40MM INOX R/C	UN	      100	       0	       0	          189.24	             0.00	            0.00
+		303723	0230	MRE013	TORNILLO HEXAGONAL 4 * 40MM INOX R/C	UN	       90	       0	       0	          170.32	             0.00	            0.00
 		303724	0230	MRE013	TORNILLO HEXAGONAL 5 * 40MM INOX R/C	UN	       71	       0	       0	          196.96	             0.00	            0.00
 		303725	0230	MRE013	TORNILLO HEXAGONAL 6 * 20MM INOX	UN	       34	       0	       0	           71.74	             0.00	            0.00
 		303726	0230	MRE013	TORNILLO HEXAGONAL 6 * 40MM INOX R/C	UN	       53	       0	       0	          188.42	             0.00	            0.00
@@ -804,24 +799,24 @@
 		303752	0230	MRE013	TORNILLO HEXAGONAL 4 * 60MM INOX	UN	       32	       0	       0	          255.33	             0.00	            0.00
 		303754	0230	MRE013	TORNILLO HEXAGONAL 5 * 16MM INOXIDABLE	UN	       84	       0	       0	           26.04	             0.00	            0.00
 		303757	0230	MRE013	TORNILLO HEXAGONAL 6 * 25M INOX42-9003B	UN	      103	       0	       0	           49.74	             0.00	            0.00
-		303767	0230	MRE013	TUERCA HEXAGONAL 1/2" INOX.	UN	       40	       0	       0	           57.66	             0.00	            0.00
+		303767	0230	MRE013	TUERCA HEXAGONAL 1/2" INOX.	UN	      434	       0	       0	          585.56	             0.00	            0.00
 		303770	0230	MRE013	TUERCA DE SEGURIDAD 1/4" INOX.	UN	       67	       0	       0	           59.41	             0.00	            0.00
-		303771	0230	MRE013	TUERCA HEXAGONAL 10MM INOX.	UN	      432	       0	       0	          560.55	             0.00	            0.00
+		303771	0230	MRE013	TUERCA HEXAGONAL 10MM INOX.	UN	      430	       0	       0	          557.95	             0.00	            0.00
 		303772	0230	MRE013	TUERCA HEXAGONAL 12MM INOX.	UN	      416	       0	       0	          597.72	             0.00	            0.00
 		303773	0230	MRE013	TUERCA HEXAGONAL 3MM INOX	UN	       17	       0	       0	            3.19	             0.00	            0.00
 		303774	0230	MRE013	TUERCA HEXAGONAL 3/16" INOX	UN	      267	       0	       0	          216.27	             0.00	            0.00
-		303775	0230	MRE013	TUERCA HEXAGONAL 3/4" HIERRO NEGRO	UN	      401	       0	       0	          449.23	             0.00	            0.00
+		303775	0230	MRE013	TUERCA HEXAGONAL 3/4" HIERRO NEGRO	UN	      400	       0	       0	          448.11	             0.00	            0.00
 		303776	0230	MRE013	TUERCA HEXAGONAL 3/4" INOX	UN	       25	       0	       0	          175.38	             0.00	            0.00
-		303777	0230	MRE013	TUERCA DE SEGURIDAD 3/8" INOX.	UN	       41	       0	       0	          108.64	             0.00	            0.00
-		303779	0230	MRE013	TUERCA HEXAGONAL 3/8" INOX	UN	       51	       0	       0	           42.27	             0.00	            0.00
-		303780	0230	MRE013	TUERCA HEXAGONAL 4MM INOX.	UN	      404	       0	       0	           75.56	             0.00	            0.00
+		303777	0230	MRE013	TUERCA DE SEGURIDAD 3/8" INOX.	UN	       40	       0	       0	          105.99	             0.00	            0.00
+		303779	0230	MRE013	TUERCA HEXAGONAL 3/8" INOX	UN	       50	       0	       0	           41.44	             0.00	            0.00
+		303780	0230	MRE013	TUERCA HEXAGONAL 4MM INOX.	UN	      402	       0	       0	           75.18	             0.00	            0.00
 		303783	0230	MRE013	TUERCA HEXAGONAL 5/16" INOX.	UN	       36	       0	       0	           22.80	             0.00	            0.00
 		303784	0230	MRE013	TUERCA 5/16" ROSCA FINA	UN	       34	       0	       0	          307.60	             0.00	            0.00
 		303787	0230	MRE013	TUERCA HEXAGONAL 5/8" INOX.	UN	      199	       0	       0	          595.01	             0.00	            0.00
 		303788	0230	MRE013	TUERCA HEXAGONAL 5MM INOX.	UN	      496	       0	       0	           64.57	             0.00	            0.00
-		303789	0230	MRE013	TUERCA HEXAGONAL 6MM INOX.	UN	      156	       0	       0	           39.20	             0.00	            0.00
+		303789	0230	MRE013	TUERCA HEXAGONAL 6MM INOX.	UN	      155	       0	       0	           38.95	             0.00	            0.00
 		303794	0230	MRE013	TUERCA HEXAGONAL 8MM INOX	UN	       82	       0	       0	           43.94	             0.00	            0.00
-		303796	0230	MRE013	TUERCA HEXAGONAL 1/4" INOX.	UN	       16	       0	       0	            7.21	             0.00	            0.00
+		303796	0230	MRE013	TUERCA HEXAGONAL 1/4" INOX.	UN	      416	       0	       0	          131.21	             0.00	            0.00
 		303797	0230	MRE013	TUERCA HEXAGONAL 3/8" INOX R/FINA	UN	        8	       0	       0	           24.33	             0.00	            0.00
 		303801	0230	MRE013	TUERCA HEXAGONAL 14MM INOX	UN	       86	       0	       0	          329.52	             0.00	            0.00
 		303802	0230	MRE013	TUERCA DE SEGURIDAD 12MM INOXIDABLE	UN	       36	       0	       0	           68.37	             0.00	            0.00
@@ -879,23 +874,22 @@
 		305392	0230	MRE013	TORNILLO HEX. 3/4" * 4"	UN	       49	       0	       0	          809.48	             0.00	            0.00
 		305401	0230	MRE013	TORNILLO AUTORROSCABLE 1X8	UN	      155	       0	       0	          123.70	             0.00	            0.00
 		305403	0230	MRE013	TORNILLO AVELLANADO 1/4 X 1 1/4	UN	       53	       0	       0	          334.14	             0.00	            0.00
-		305404	0230	MRE013	TORNILLO AVELLANADO 5/16 x1"	UN	       10	       0	       0	           40.91	             0.00	            0.00
-		305404	0280	MRE013	TORNILLO AVELLANADO 5/16 x1"	UN	       50	       0	       0	          204.54	             0.00	            0.00
+		305404	0230	MRE013	TORNILLO AVELLANADO 5/16 x1"	UN	       60	       0	       0	          245.45	             0.00	            0.00
 		306485	0230	MRE013	TORNILLO AUTORROSCABLE 3/16" * 1" INOX	UN	      200	       0	       0	           80.00	             0.00	            0.00
 		306550	0230	MRE012	CONTACTOR 3RT1044-1AL20	UN	        1	       0	       0	        1,443.04	             0.00	            0.00
 		306671	0230	MRE002	CHUMACERA UCF 208-108D1	UN	        3	       0	       0	          841.53	             0.00	            0.00
-		306679	0230	MRE011	ANGULAR 3/16" * 1 1/2" * 20` ACERO INOX	UN	        6	       0	       0	        3,314.71	             0.00	            0.00
+		306679	0230	MRE011	ANGULAR 3/16" * 1 1/2" * 20` ACERO INOX	UN	        2	       0	       0	        1,104.90	             0.00	            0.00
 		306700	0230	MRE005	RACOR QST-10	UN	       12	       0	       0	          891.47	             0.00	            0.00
 		306701	0230	MRE005	RACOR QS 3/8-10	UN	       21	       0	       0	          520.00	             0.00	            0.00
 		306874	0230	MRE013	TORNILLO 3/16 * 2" HEXAGONAL	UN	       76	       0	       0	          115.53	             0.00	            0.00
 		306880	0230	MRE013	TORNILLO HEXAGONAL 10 * 80MM INOX	UN	       16	       0	       0	          404.96	             0.00	            0.00
-		306891	0230	MRE012	CINCHO PLASTICO 12"	UN	    5,700	       0	       0	          912.00	             0.00	            0.00
+		306891	0230	MRE012	CINCHO PLASTICO 12"	UN	    5,500	       0	       0	          880.00	             0.00	            0.00
 		306910	0230	MRE001	ABRAZADERA 1" CLAMP INOX	UN	        5	       0	       0	          133.95	             0.00	            0.00
 		307239	0230	MRE002	CHUMACERA P/COJINETE 22218	UN	        2	       0	       0	        9,120.00	             0.00	            0.00
 		307258	0230	MRE013	TORNILLO ALLEN 1/4" * 3"	UN	       19	       0	       0	           97.35	             0.00	            0.00
 		307259	0230	MRE013	TORNILLO ALLEN 6*50MM INOX	UN	       64	       0	       0	          125.04	             0.00	            0.00
 		307260	0230	MRE013	TORNILLO ALLEN 8 * 20MM INOX	UN	       48	       0	       0	          418.08	             0.00	            0.00
-		307305	0230	MRE012	TEMPORIZADOR SIEMENS 0-20S	UN	        7	       0	       0	        3,468.75	             0.00	            0.00
+		307305	0230	MRE012	TEMPORIZADOR SIEMENS 0-20S	UN	        6	       0	       0	        2,973.21	             0.00	            0.00
 		307342	0230	MRE001	CODO 2", 45° SOLDABLE INOX	UN	        2	       0	       0	          205.40	             0.00	            0.00
 		307416	0230	MRE003	RETENEDOR 30*47*7	UN	        5	       0	       0	          138.77	             0.00	            0.00
 		307437	0230	MRE005	RACOR QS-12	UN	        9	       0	       0	          501.38	             0.00	            0.00
@@ -938,10 +932,11 @@
 		310385	0230	MRE011	KIT ORING EN PULGADAS	UN	        1	       0	       0	          151.79	             0.00	            0.00
 		310502	0230	MRE011	ANGULAR 2 X 2 X1/4" A/I	UN	        4	       0	       0	        4,017.08	             0.00	            0.00
 		310517	0230	MRE007	RODO LOCO 25T. 35MM	UN	        4	       0	       0	        2,678.60	             0.00	            0.00
+		310594	0280	MRE012	CABLE TSJ 4*10	M	      250	       0	       0	       10,912.50	             0.00	            0.00
 		310679	0230	MRE007	RODO LOCO 25T. 45MM	UN	        3	       0	       0	        1,387.11	             0.00	            0.00
 		310811	0230	MRE011	BARRA ACERO INOX 40MM	TF	        3	       0	       0	          736.65	             0.00	            0.00
 		310812	0230	MRE011	BARRA ACERO INOX 45MM	TF	        5	       0	       0	        2,366.07	             0.00	            0.00
-		310816	0230	MRE011	BARRA DE BRONCE 1 1/2"	TF	        5	       0	       0	        5,357.15	             0.00	            0.00
+		310816	0230	MRE011	BARRA DE BRONCE 1 1/2"	TF	        4	       0	       0	        4,285.72	             0.00	            0.00
 		310817	0230	MRE011	BARRA DE BRONCE 2"	TF	        3	       0	       0	        5,357.14	             0.00	            0.00
 		310819	0230	MRE011	BARRA DE BRONCE 3"	TF	        2	       0	       0	        4,121.43	             0.00	            0.00
 		310831	0230	MRE011	BARRA TERMOPLASTICA 1"	TF	    4.500	       0	       0	          292.72	             0.00	            0.00
@@ -959,7 +954,7 @@
 		312126	0230	MRE012	MODULO 1769-OB32 AB 32 SALIDAS 24VDC	UN	        1	       0	       0	        3,995.09	             0.00	            0.00
 		312170	0230	MRE012	PRENSA ESTOPA PG16	UN	       29	       0	       0	          479.97	             0.00	            0.00
 		312210	0230	MRE012	CABLE PROTOFLEX 3X1.5MM	M	       20	       0	       0	          223.30	             0.00	            0.00
-		312457	0280	MRE011	PLATINA INOX DE 1/8" X 1"	UN	       20	       0	       0	        2,768.00	             0.00	            0.00
+		312457	0280	MRE011	PLATINA INOX DE 1/8" X 1"	UN	       20	       0	       0	        2,767.91	             0.00	            0.00
 		313017	0230	MRE025	GOLOSO PUNTA BROCA 1"	UN	       88	       0	       0	           31.68	             0.00	            0.00
 		313370	0230	MRE012	BORNERAS DE 35MM	UN	       20	       0	       0	        1,600.00	             0.00	            0.00
 		315239	0230	MRE012	CONECTOR RECTO LT 2"	UN	       12	       0	       0	          389.11	             0.00	            0.00
@@ -968,11 +963,10 @@
 		316003	0230	MRE013	TORNILLOS DE EXPANCION DE 1/2* x 2" INOX	UN	       22	       0	       0	        1,846.73	             0.00	            0.00
 		316176	0230	MRE002	COJINETE LM 603049/011/Q	UN	        4	       0	       0	          426.44	             0.00	            0.00
 		316288	0230	MRE005	KIT EMPAQUE P/CILINDRO ADVULQ-50-60-P-AS	UN	        3	       0	       0	        1,712.48	             0.00	            0.00
-		316332	0230	MRE007	HEMBRA PLATINA ACERO INOX DE 2"x1/4"x 4M	UN	       22	       0	       0	        7,811.62	             0.00	            0.00
-		316383	0230	MRE011	LAMINA DE ACERO INOX DE 1/8" 4*8"	UN	        2	       0	       0	        4,732.14	             0.00	            0.00
+		316332	0230	MRE007	HEMBRA PLATINA ACERO INOX DE 2"x1/4"x 4M	UN	       20	       0	       0	        7,101.47	             0.00	            0.00
 		316385	0230	MRE014	GRASA OMEGA 57 P/COJ. U21854	UN	        5	       0	       0	        3,437.50	             0.00	            0.00
 		316387	0230	MRE014	ACEITE OMEGA 609 ISO VG32	UN	        8	       0	       0	       19,453.57	             0.00	            0.00
-		316411	0230	MRE012	PRENSA ESTOPA PG12	UN	        6	       0	       0	           70.50	             0.00	            0.00
+		316411	0230	MRE012	PRENSA ESTOPA PG12	UN	        4	       0	       0	           47.00	             0.00	            0.00
 		316412	0230	MRE005	REDUCIRDOR QS 10-8 FESTO	UN	       50	       0	       0	        1,025.34	             0.00	            0.00
 		316413	0230	MRE005	REDUCIRDOR QS 8-6 FESTO	UN	       17	       0	       0	          404.07	             0.00	            0.00
 		316414	0230	MRE005	REDUCIRDOR QS 6-4 FRESTO	UN	       12	       0	       0	          442.28	             0.00	            0.00
@@ -988,7 +982,7 @@
 		318985	0230	MRE001	ABRAZADERA DE FIJACION H. DE 2.1/2" INOX	UN	        6	       0	       0	          241.14	             0.00	            0.00
 		318986	0230	MRE001	ABRAZADERA DE FIJACION HEX. DE 1" INOX	UN	       10	       0	       0	          167.70	             0.00	            0.00
 		319319	0230	MRE011	ARMAFLEX EN LAMINAS 36 X 48 X 3/4"	UN	        8	       0	       0	        1,454.54	             0.00	            0.00
-		319326	0230	MRE011	SUPER BONDER 495	UN	       43	       0	       0	        3,866.92	             0.00	            0.00
+		319326	0230	MRE011	SUPER BONDER 495	UN	       42	       0	       0	        3,776.99	             0.00	            0.00
 		319772	0230	MRE001	TUBO CUADRADO DE ACERO INOX DE 2"x2"x1.5	UN	        8	       0	       0	        2,607.06	             0.00	            0.00
 		319774	0230	MRE011	HEMBRA PLATINA INOX DE 1/8"x1/2"	UN	        3	       0	       0	          147.33	             0.00	            0.00
 		319819	0230	MRE004	CORREA EN V TIPO A76	UN	        4	       0	       0	          194.93	             0.00	            0.00
@@ -1010,7 +1004,7 @@
 		321712	0230	MRE088	RODAMIENTO CILINDRICO 22218-K 160*90*40	UN	        3	       0	       0	        5,198.10	             0.00	            0.00
 		322047	0231	MRE092	O-RING 0-162-20-005-2 5*1 = 328016	UN	        4	       0	       0	            5.24	             0.00	            0.00
 		322440	0230	MRE095	SALIDA DIGITAL 8*24VDC/0 5A6ES5 441-8MA1	UN	        1	       0	       0	        2,678.58	             0.00	            0.00
-		322502	0230	MRE097	PRENSA BOTELLA 1-460-50-100-0	UN	       50	       0	       0	       11,343.50	             0.00	            0.00
+		322502	0230	MRE097	PRENSA BOTELLA 1-460-50-100-0	UN	       30	       0	       0	        6,805.98	             0.00	            0.00
 		322551	0230	MRE098	PRENSA BOTELLA 596-8 INT ASTRIADA LOCAL	UN	       47	       0	       0	          957.36	             0.00	            0.00
 		323005	0230	MRE101	FUSIBLE 500V 125A TIPO 3NA1SIEMENS	UN	        1	       0	       0	          106.33	             0.00	            0.00
 		323021	0230	MRE101	JUNTA UNION DIN DN 80 C005043	UN	        4	       0	       0	          222.65	             0.00	            0.00
@@ -1086,7 +1080,7 @@
 		323705	0230	MRE115	CENTRALIZ.RESORTE 7120.0154/11/3121.0005	UN	       65	       0	       0	        5,610.37	             0.00	            0.00
 		323706	0230	MRE115	CENTRALIZADOR 7120.0154/08/3121.0007	UN	       78	       0	       0	        5,943.10	             0.00	            0.00
 		323708	0230	MRE115	PLACA PARA CABEZAL DE ENCAJONADORA	UN	        1	       0	       0	        4,500.00	             0.00	            0.00
-		323712	0230	MRE115	PRENSA BOTELLAS C/RANURADO POLAR	UN	      107	       0	       0	        3,641.50	             0.00	            0.00
+		323712	0230	MRE115	PRENSA BOTELLAS C/RANURADO POLAR	UN	       97	       0	       0	        3,301.17	             0.00	            0.00
 		323716	0230	MRE115	TUERCA CENTRALIZ.7120.0154/09/3121.0006	UN	       53	       0	       0	        2,426.41	             0.00	            0.00
 		323717	0230	MRE117	ANILLO "O" 7010.0434/23/9000.7147	UN	       77	       0	       0	          225.29	             0.00	            0.00
 		323718	0230	MRE117	BUJE 55mm. 7010.0416/10/4011.	UN	        7	       0	       0	           56.00	             0.00	            0.00
@@ -1135,7 +1129,7 @@
 		3300449	0230	MRE012	CONTACTOR DIL M9-10 XTCE009B10 24 VDC	UN	        7	       0	       0	        3,218.63	             0.00	            0.00
 		3300453	0230	MRE012	LR44 BATTERY	UN	        2	       0	       0	           71.43	             0.00	            0.00
 		3300480	0230	MRE113	O RING 7mm x 3mm x 2mm D70°	UN	       60	       0	       0	        1,993.93	             0.00	            0.00
-		3300488	0230	MRE011	RETAZO LIMPIADOR 12X15	LB	      533	       0	       0	        3,331.25	             0.00	            0.00
+		3300488	0230	MRE011	RETAZO LIMPIADOR 12X15	LB	      497	       0	       0	        3,106.25	             0.00	            0.00
 		3301019	0230	MRE003	50 X 80 X 10 A-NBR SEAL	UN	        3	       0	       0	          102.38	             0.00	            0.00
 		3301267	0230	MRE010	MACHUELO HSS 1/16" NPT	JGO	        2	       0	       0	           64.27	             0.00	            0.00
 		3301483	0230	MRE002	CHUMACERA UCP 212	UN	        3	       0	       0	        2,413.03	             0.00	            0.00
@@ -1167,12 +1161,12 @@
 		3305426	0230	MRE011	VALVULA DE 1/2" TOMA MUESTRA SANIT.	UN	        3	       0	       0	          910.99	             0.00	            0.00
 		3305436	0230	MRE012	SENSOR INDUCTIVO E2A-M12LN08-M1-B1 24VDC	UN	        1	       0	       0	        1,629.47	             0.00	            0.00
 		3305839	0230	MRE011	TUBO 1" ACERO INOX SANITARIO	UN	        4	       0	       0	          807.91	             0.00	            0.00
-		3305873	0230	MRE012	SENSOR FOTOELECTRICO WTV190T-P430 SICK	UN	        1	       0	       0	        4,548.50	             0.00	            0.00
 		330591	0230	MRE115	RULEMAN P/PVC 9000.6992-26	UN	        4	       0	       0	          100.00	             0.00	            0.00
 		3305910	0230	MRE005	RACOR PASAMURO QSS-6	UN	        3	       0	       0	          128.40	             0.00	            0.00
 		3305941	0230	MRE001	TORNILLO HEXAGONAL 1/2" * 2 1/2" INOX	UN	       33	       0	       0	          558.57	             0.00	            0.00
 		3306611	0230	MRE012	CABLE TSJ 3*16	M	       40	       0	       0	          321.99	             0.00	            0.00
 		3308365	0230	MRE012	CANALETA PLASTICA 20MM*12.5MM  LARG 2MTS	UN	       20	       0	       0	          254.01	             0.00	            0.00
+		3308661	0230	MRE006	FAJA DE VELECIDAD VARIABLE 630 HX 200	UN	        1	       0	       0	        1,736.12	             0.00	            0.00
 		3308668	0230	MRE006	ACOPLE FLEX LOVE JOY 9S 1.750 EJE 1.3/4"	UN	        3	       0	       0	        2,238.75	             0.00	            0.00
 		3308977	0230	MRE012	MOD. DE SAL DIG. A-B 16PT 24DC 1762-0B16	UN	        1	       0	       0	        1,666.59	             0.00	            0.00
 		3308978	0230	MRE012	MOD. DE ENT DIG. A-B 16PT 24DC 1762-IQ16	UN	        2	       0	       0	        2,743.40	             0.00	            0.00
@@ -1180,7 +1174,7 @@
 		3308980	0230	MRE012	PLC ALLEN-BRADLEY MICROLOGIX 1400	UN	        1	       0	       0	        7,024.02	             0.00	            0.00
 		3309016	0230	MRE013	TUERCA 1/2" A/C GRADO 8	UN	       53	       0	       0	           26.24	             0.00	            0.00
 		3309552	0230	MRE007	2Pz ORDENADORES P/N 128 GUIA DE RODILLOS	UN	        1	       0	       0	        2,671.40	             0.00	            0.00
-		3309844	0230	MRE013	PERNO HEXAGONAL 1/2" X 4 1/2" INOX	UN	       12	       0	       0	          158.64	             0.00	            0.00
+		3309844	0230	MRE013	PERNO HEXAGONAL 1/2" X 4 1/2" INOX	UN	        6	       0	       0	           79.32	             0.00	            0.00
 		3309874	0230	MRE012	SENSOR DE PERSION SICK S/N 09070042	UN	        2	       0	       0	        9,164.63	             0.00	            0.00
 		3309877	0230	MRE012	SENSOR FOTOELECTRICO SICK WL27-3P2450	UN	        3	       0	       0	        6,467.80	             0.00	            0.00
 		3309878	0230	MRE005	REGULADOR FESTO GR-QS-6	UN	       14	       0	       0	        2,619.99	             0.00	            0.00
@@ -1201,6 +1195,7 @@
 		331204	0230	MRE113	TUERCA HRR006-32-210826	UN	        7	       0	       0	           14.68	             0.00	            0.00
 		3312302	0230	MRE002	RODAMIENTO 16008	UN	        4	       0	       0	          404.15	             0.00	            0.00
 		3312448	0230	MRE003	RETENEDOR 16*28*7	UN	       10	       0	       0	          178.57	             0.00	            0.00
+		3312535	0280	MRE003	RETENEDOR 80*105*13	UN	        5	       0	       0	          647.35	             0.00	            0.00
 		331272	0230	MRE103	BRACKET CONVEYOR PROLINE 14820	UN	        1	       0	       0	        3,065.42	             0.00	            0.00
 		3313106	0230	MRE011	ALDABA 80MM X 30MM	UN	        7	       0	       0	          199.02	             0.00	            0.00
 		3313421	0230	MRE011	SELLO MECANICO 25MM MG12	UN	        5	       0	       0	        6,865.43	             0.00	            0.00
@@ -1209,7 +1204,7 @@
 		3313832	0230	MRE012	MICRORELE 24VDC 6A #2961105 PHOENIX CON	UN	        7	       0	       0	        2,067.82	             0.00	            0.00
 		331386	0231	MRE211	ASSY, CPU CONFIGURED/PROG 44222	UN	        1	       0	       0	      197,323.90	             0.00	            0.00
 		3313868	0230	MRE012	PRENSA ESTOPA PG - 9	UN	        8	       0	       0	           53.11	             0.00	            0.00
-		3314061	0280	MRE003	RETENEDOR 22*32*7	UN	       20	       0	       0	          632.20	             0.00	            0.00
+		3314061	0230	MRE003	RETENEDOR 22*32*7	UN	       20	       0	       0	          632.20	             0.00	            0.00
 		3314071	0230	MRE003	RETENEDOR 40*62*8	UN	        4	       0	       0	          172.63	             0.00	            0.00
 		3314122	0230	MRE005	RACOR RECTO 1/4"X12MM	UN	        5	       0	       0	          164.37	             0.00	            0.00
 		3314210	0230	MRE011	FILTRO COALESCENTE 40B MFP 10/30 5940413	UN	        5	       0	       0	       29,902.03	             0.00	            0.00
@@ -1222,7 +1217,7 @@
 		3315538	0230	MRE003	RETENEDOR 45X75X8	UN	       11	       0	       0	          548.69	             0.00	            0.00
 		3315978	0230	MRE012	4CHANEL ANALOG CURRENT/VOLT.OUTPUTMOD	UN	        1	       0	       0	        8,557.72	             0.00	            0.00
 		3315979	0230	MRE012	GUARDAMOTOR 14.5-20A 10kA/480VAC	UN	        1	       0	       0	          763.38	             0.00	            0.00
-		3316045	0280	MRE012	VARIADOR ALLEN BRADLEY 25 HP 480V	UN	        1	       0	       0	       28,211.46	             0.00	            0.00
+		3316045	0230	MRE012	VARIADOR ALLEN BRADLEY 25 HP 480V	UN	        1	       0	       0	       28,211.46	             0.00	            0.00
 		3316049	0230	MRE012	Sensor detector Luz Ultra violeta	UN	        1	       0	       0	       12,294.65	             0.00	            0.00
 		3316170	0230	MRE012	MODULO ENTRADA ANALOGICA ML1500 8 AI	UN	        2	       0	       0	       12,989.83	             0.00	            0.00
 		3316171	0230	MRE012	RELEINTERPOS RIELDIN 24VAC/DC 10AMP	UN	       19	       0	       0	        4,284.50	             0.00	            0.00
@@ -1261,7 +1256,7 @@
 		3321663	0230	MRE005	MANGUERA ROJA 3/4" 200PSI GATES	M	       15	       0	       0	        3,442.95	             0.00	            0.00
 		3321690	0230	MRE011	LAMINA POLICARBONATO de 1/8x4*x8*	UN	        1	       0	       0	          803.55	             0.00	            0.00
 		3321701	0230	MRE001	MANERAL 2 POSICIONES DN 80-100/3"-4" A.	UN	        2	       0	       0	          642.86	             0.00	            0.00
-		3321702	0230	MRE011	DISCO DE CORTE EHT 115-1,0 A 60 R SG-INO	UN	      397	       0	       0	        3,976.13	             0.00	            0.00
+		3321702	0230	MRE011	DISCO DE CORTE EHT 115-1,0 A 60 R SG-INO	UN	      297	       0	       0	        2,974.59	             0.00	            0.00
 		3321948	0230	MRE012	SUPRESTHOR TRS9 p 480 VAC 300KAP Cat."B"	UN	        1	       0	       0	        1,325.90	             0.00	            0.00
 		3322020	0230	MRE012	CONECTOR P/BOBINA MSN1W-110-50/60-OD	UN	        7	       0	       0	          236.04	             0.00	            0.00
 		3322136	0230	MRE012	MODULO ET 200	UN	        4	       0	       0	        7,500.00	             0.00	            0.00
@@ -1288,7 +1283,7 @@
 		332508	0230	MRE012	DIGITAL INPUT MODULE 6ES7 131-4BF00-0AA0	UN	        1	       0	       0	          855.36	             0.00	            0.00
 		3325110	0230	MRE011	ELECTRODO TUNGSTENO 1/8" PARA TIG	UN	        5	       0	       0	          178.59	             0.00	            0.00
 		3325163	0230	MRE011	ANGULAR 1 1/4" x 3*16 ACERO INOX.	UN	        5	       0	       0	        2,352.70	             0.00	            0.00
-		3325201	0230	MRE012	SENSOR PEPPERL+FUCHS MLV1254-G76B124128	UN	        7	       0	       0	       14,289.58	             0.00	            0.00
+		3325201	0230	MRE012	SENSOR PEPPERL+FUCHS MLV1254-G76B124128	UN	        6	       0	       0	       12,248.21	             0.00	            0.00
 		3325240	0230	MRE004	CORREA A23	UN	        3	       0	       0	           72.76	             0.00	            0.00
 		3325256	0230	MRE002	RODAMIENTO DE RODILLOS MU1309	UN	        4	       0	       0	        1,460.02	             0.00	            0.00
 		3325257	0230	MRE002	RODAMIENTO 208 WDD 40mm x 80mm x 18mm	UN	        3	       0	       0	          959.92	             0.00	            0.00
@@ -1304,15 +1299,15 @@
 		3326220	0230	MRE001	VALVULA MARIPOSA DE 3" TYPO WAFER	UN	        2	       0	       0	        1,482.14	             0.00	            0.00
 		3326320	0230	MRE001	REDUCIDOR CONCENTRICO 1 1/2 A 1"	UN	        1	       0	       0	           41.30	             0.00	            0.00
 		3326330	0230	MRE004	CORREA DENTADA 560XH 64 DIENTES	UN	        3	       0	       0	        5,926.09	             0.00	            0.00
-		3326332	0230	MRE010	CINTA DE VINIL DE 1/2" AMARILLA 6001343U	UN	       13	       0	       0	        4,766.25	             0.00	            0.00
+		3326332	0230	MRE010	CINTA DE VINIL DE 1/2" AMARILLA 6001343U	UN	        9	       0	       0	        3,299.71	             0.00	            0.00
 		332637	0231	MRE293	O-RING (19*2 EPDM) 0-900-06-028-0	UN	        3	       0	       0	           37.67	             0.00	            0.00
 		3326503	0230	MRE011	LAMINA DE METAL DESPLEGADO4X8X1/8 INOX	UN	        2	       0	       0	        4,076.93	             0.00	            0.00
 		3326543	0230	MRE008	CLEANING V905 Q	UN	        6	       0	       0	            0.00	             0.00	            0.00
 		3326571	0230	MRE007	PERFIL 20MM*20MM DIVISOR DE PAQUETES	TF	        6	       0	       0	          937.50	             0.00	            0.00
 		3326615	0230	MRE001	REDUCCION BUSHING 3/4" A 3/8" INOX ROSCA	UN	        3	       0	       0	           41.29	             0.00	            0.00
 		3326651	0230	MRE007	FAJA ROUGH-TOP NEGRA 350MM BANDA PLANA	M	    2.540	       0	       0	          566.95	             0.00	            0.00
-		3326695	0230	MRE012	TOMACORRIENTE INDUSTRIAL DOBLE 110V	UN	       46	       0	       0	          246.53	             0.00	            0.00
-		3326735	0230	MRE011	DISCO DE LIJA 5¨ GRANO 80 P/USO PULIDORA	UN	       49	       0	       0	        2,625.42	             0.00	            0.00
+		3326695	0230	MRE012	TOMACORRIENTE INDUSTRIAL DOBLE 110V	UN	       38	       0	       0	          203.65	             0.00	            0.00
+		3326735	0230	MRE011	DISCO DE LIJA 5¨ GRANO 80 P/USO PULIDORA	UN	       42	       0	       0	        2,250.36	             0.00	            0.00
 		3327254	0230	MRE006	SPROCKET 50B-22 INOX	UN	        1	       0	       0	        1,066.07	             0.00	            0.00
 		3329162	0230	MRE013	TUERCA DE SEGURIDAD 1/2" INOX	UN	      109	       0	       0	          292.58	             0.00	            0.00
 		3329165	0230	MRE003	RETENEDOR CR47395	UN	        6	       0	       0	        2,159.22	             0.00	            0.00
@@ -1321,9 +1316,9 @@
 		3330535	0230	MRE001	UNION SMS SANIT 2" INOX	UN	        4	       0	       0	          412.00	             0.00	            0.00
 		3330642	0230	MRE013	TUERCA DE SEGURIDAD 6MM INOX	UN	       60	       0	       0	           80.40	             0.00	            0.00
 		3330744	0230	MRE001	EMPAQUE DN40 DE EPDM SANITARIO	UN	        3	       0	       0	          953.57	             0.00	            0.00
-		3330756	0230	MRE012	SENSOR REFLECTIVO WL100-P4420 SICK	UN	        6	       0	       0	        8,196.98	             0.00	            0.00
+		3330756	0230	MRE012	SENSOR REFLECTIVO WL100-P4420 SICK	UN	        5	       0	       0	        6,830.82	             0.00	            0.00
 		3330819	0230	MRE002	CHUMACERA F207J UC207	UN	        2	       0	       0	          537.85	             0.00	            0.00
-		3330852	0230	MRE004	CORREA 14GTR-2800-37	UN	        1	       0	       0	        2,336.36	             0.00	            0.00
+		3330852	0230	MRE004	CORREA 14GTR-2800-37	UN	        2	       0	       0	        4,602.61	             0.00	            0.00
 		3330853	0230	MRE004	CORREA 14MGT-1750-37	UN	        1	       0	       0	        3,347.04	             0.00	            0.00
 		3330854	0230	MRE004	CORREA 14MGT-1750-68	UN	        1	       0	       0	        5,778.12	             0.00	            0.00
 		3330876	0230	MRE013	TORNILLO HEXAGONAL 1/2" * 3" HN	UN	       23	       0	       0	          105.07	             0.00	            0.00
@@ -1366,7 +1361,7 @@
 		3333424	0230	MRE010	ANTENA PARA RADIO VERTEX VX-231-G6-5	UN	        5	       0	       0	          535.72	             0.00	            0.00
 		3333517	0230	MRE003	RETENEDOR 62*120*12	UN	        3	       0	       0	          575.37	             0.00	            0.00
 		3333873	0230	MRE011	VALVULA DE PEDAL	UN	        0	       0	       4	            0.00	             0.00	        2,946.40
-		3334458	0230	MRE010	BARRENO PORTATIL BATERIA RECARGABLE	UN	        5	       0	       0	        8,035.75	             0.00	            0.00
+		3334458	0230	MRE010	BARRENO PORTATIL BATERIA RECARGABLE	UN	        5	       0	       0	        8,035.71	             0.00	            0.00
 		3334583	0230	MRE014	KLUBERPLEX BEM 41-132	KG	        4	       0	       0	        1,607.33	             0.00	            0.00
 		3334589	0230	MRE012	UPS 1,500 VA 120 VOLT 60 HZ	UN	        6	       0	       0	       10,755.34	             0.00	            0.00
 		3334640	0230	MRE001	BASE P/ACTUADOR NEUMA P/VALVULA DE 2"	UN	        2	       0	       0	          434.53	             0.00	            0.00
@@ -1374,7 +1369,7 @@
 		3334650	0230	MRE013	TUERCA DE 1 1/2" INOX	UN	       16	       0	       0	        2,385.31	             0.00	            0.00
 		3334842	0230	MRE012	SENSOR INDUCTIVO IM08-03BPS-ZT1	UN	        1	       0	       0	        1,082.81	             0.00	            0.00
 		3334844	0230	MRE010	LLAVE COLA CORONA No. 36 KING TONY	UN	        8	       0	       0	        1,485.71	             0.00	            0.00
-		3334907	0230	MRE014	KRAFFT GRASA GRAFITAD ESPECIAL SPRAY KP6	UN	       11	       0	       0	          883.93	             0.00	            0.00
+		3334907	0230	MRE014	KRAFFT GRASA GRAFITAD ESPECIAL SPRAY KP6	UN	       10	       0	       0	          803.57	             0.00	            0.00
 		3335100	0230	MRE002	RODAMIENTO SKF 33208	UN	        1	       0	       0	          181.59	             0.00	            0.00
 		3335139	0230	MRE012	194E-A-P11 A/B CONTACT	UN	        2	       0	       0	          406.68	             0.00	            0.00
 		3335162	0230	MRE012	SENSOR INDUCTIVO IM12 06BPS NC1	UN	        2	       0	       0	        2,763.57	             0.00	            0.00
@@ -1390,7 +1385,7 @@
 		3335548	0230	MRE012	SIRENA CON ESTROBO FIRE 24 VDC	UN	        5	       0	       0	        2,625.00	             0.00	            0.00
 		3335620	0230	MRE007	SPROCKET NS815 25T 40mm BIPARTIDO	UN	        6	       0	       0	        4,478.29	             0.00	            0.00
 		3335716	0230	MRE011	LAMINA POLICARBONATO de 1/4¨ x 4´ x 8´	UN	        1	       0	       0	        1,250.00	             0.00	            0.00
-		3335766	0280	MRE011	FRESA 5/8¨ 4 FILOS TUGSTENO	UN	        2	       0	       0	        1,964.28	             0.00	            0.00
+		3335766	0230	MRE011	FRESA 5/8¨ 4 FILOS TUGSTENO	UN	        2	       0	       0	        1,964.28	             0.00	            0.00
 		3335767	0230	MRE011	FRESA 1¨ 4 FILOS TUGSTENO	UN	        3	       0	       0	       12,857.16	             0.00	            0.00
 		3335781	0230	MRE011	VALVULA ASIENTO INCLINADO 2" SIMP.EFECTO	UN	        2	       0	       0	        3,886.62	             0.00	            0.00
 		3336204	0230	MRE101	SELLO DN 100 PARA BALVULA MARIPOSA	UN	        1	       0	       0	          156.25	             0.00	            0.00
@@ -1399,7 +1394,7 @@
 		3336254	0230	MRE012	MOTOREDUC.SEW KA77/TDRE90L4 2HP 230/460V	UN	        1	       0	       0	       19,598.22	             0.00	            0.00
 		3336259	0230	MRE002	ROTULA GEEW32ES	UN	        5	       0	       0	        1,114.95	             0.00	            0.00
 		3336263	0230	MRE012	SENSOR NIVEL 840E-TB1B1A104 ALLEN BRAD	UN	        6	       0	       0	       20,355.00	             0.00	            0.00
-		3336279	0230	MRE010	NAVAJA DE ACERO INOX C/MANGO DE PLASTICO	UN	       19	       0	       0	        3,944.20	             0.00	            0.00
+		3336279	0230	MRE010	NAVAJA DE ACERO INOX C/MANGO DE PLASTICO	UN	       12	       0	       0	        2,491.07	             0.00	            0.00
 		3336362	0230	MRE012	SWITCH FIN DE CARRERA ZCMD21C12	UN	        2	       0	       0	        5,112.05	             0.00	            0.00
 		3336408	0230	MRE012	PUNTAS P/ MULTIMETRO FLUKE 179	UN	        2	       0	       0	           17.85	             0.00	            0.00
 		3336706	0230	MRE012	ORING PARA LAMPARA UV OPTIMA 320U	UN	       24	       0	       0	        1,114.32	             0.00	            0.00
@@ -1431,7 +1426,6 @@
 		3337739	0230	MRE012	MEDIDOR DE FLUJO MAG 1100F DN50 SIEMENS	UN	        1	       0	       0	       26,339.29	             0.00	            0.00
 		3337784	0230	MRE012	CABLE AWG # 12 THHN COLOR BLANCO	M	      140	       0	       0	          662.09	             0.00	            0.00
 		3337785	0230	MRE012	CABLE AWG # 12 THHN COLOR VERDE	M	       48	       0	       0	          183.35	             0.00	            0.00
-		3337788	0230	MRE012	CAJA RECTANGULAR PLASTICA COLOR BLANCO	UN	        6	       0	       0	           27.27	             0.00	            0.00
 		3337790	0230	MRE012	TOMACORRIENTE TIPO PENDULO 3 POLOS C/S	UN	        6	       0	       0	           45.02	             0.00	            0.00
 		3337803	0230	MRE012	NIPLE BUSHING GALVANIZADO DE 1 1/2	UN	        2	       0	       0	           17.94	             0.00	            0.00
 		3337804	0230	MRE013	TARUGO PLASTICO EXPANSIVO DE 1/4¨	UN	      238	       0	       0	           57.84	             0.00	            0.00
@@ -1450,7 +1444,6 @@
 		3338323	0230	MRE011	MANGUERA CORRUGADA PLASTICA 8"	UN	    2.500	       0	       0	        1,071.42	             0.00	            0.00
 		3338510	0230	MRE001	VALVULA MARIPOSA INOX DE 1¨ CLAMP	UN	        2	       0	       0	        1,075.51	             0.00	            0.00
 		3338540	0230	MRE012	ELECTROVALVULA ASCO 110V DE 1/2NPT	UN	        2	       0	       0	        7,187.50	             0.00	            0.00
-		3338682	0230	MRE002	CHUMACERA P12262 1-11/16	UN	        1	       0	       0	        1,517.85	             0.00	            0.00
 		3338697	0230	MRE011	ABRAZADERA TIPO U 2"*3/8	UN	       10	       0	       0	          442.85	             0.00	            0.00
 		333883	0230	MRE278	1114282 LOCKWASHER	UN	        1	       0	       0	           63.26	             0.00	            0.00
 		3338846	0230	MRE012	ELECTROVALV. SPIRAXSARCO120/60VCA¼¨BPS	UN	        1	       0	       0	        1,147.32	             0.00	            0.00
@@ -1483,7 +1476,7 @@
 		3340261	0230	MRE001	FERRULE INOX. 1 1/2"	UN	        5	       0	       0	           53.60	             0.00	            0.00
 		334028	0231	MRE211	PERFIL DESGASTE PARED EXT. 43271-1	TF	        8	       0	       0	        2,743.61	             0.00	            0.00
 		334145	0230	MRE101	CONECTOR P/SONDA BALLUF BKS-S 32M-05	UN	        1	       0	       0	        8,122.80	             0.00	            0.00
-		3342583	0230	MRE011	HEAVY DUTY ANTI-SEIZE LOCTITE 51606	UN	       14	       0	       0	        5,124.97	             0.00	            0.00
+		3342583	0230	MRE011	HEAVY DUTY ANTI-SEIZE LOCTITE 51606	UN	       13	       0	       0	        4,758.90	             0.00	            0.00
 		3342886	0230	MRE011	SELLO MECANICO 28MM CSF-J28H/0280-G9	UN	        1	       0	       0	        9,977.93	             0.00	            0.00
 		3342943	0230	MRE011	VALVULA HOMBRE MUERTO 1/2'' APOLLO	UN	        1	       0	       0	        3,341.08	             0.00	            0.00
 		3342975	0230	MRE001	FLANGE ACERO INOX. 304 DE 2 7/8" * 6"	UN	        3	       0	       0	          353.58	             0.00	            0.00
@@ -1498,7 +1491,7 @@
 		3344324	0230	MRE011	LAMINA POLICARBONATO DE 1/16"x4´x8´	UN	        1	       0	       0	        1,160.71	             0.00	            0.00
 		3344423	0230	MRE001	ABRAZADERA FIJACION HEX. DE 1 1/2" INOX	UN	        2	       0	       0	           37.50	             0.00	            0.00
 		3344464	0230	MRE013	TORNILLO BUSCA ROSCA # 08 X 2"	UN	       44	       0	       0	           34.75	             0.00	            0.00
-		3344850	0230	MRE011	FIBRA CAFÉ 7440	UN	        4	       0	       0	           66.08	             0.00	            0.00
+		3344850	0230	MRE011	FIBRA CAFÉ 7440	UN	        1	       0	       0	           16.52	             0.00	            0.00
 		3344851	0230	MRE011	FIBRA MARRON 7447	UN	       25	       0	       0	          384.79	             0.00	            0.00
 		3344852	0230	MRE011	LIMPIADOR STAINLESS STEEL	UN	        3	       0	       0	          281.25	             0.00	            0.00
 		3344853	0230	MRE011	FIBRA POWER 2000	UN	       19	       0	       0	          148.34	             0.00	            0.00
@@ -1507,14 +1500,12 @@
 		3345457	0231	MRE014	CELEROL FL7201 0903139410/0902813197	L	       20	       0	       0	        8,240.03	             0.00	            0.00
 		3345458	0231	MRE014	CELEROL FL7203 5L 0-903-15-066-9	L	        5	       0	       0	        2,288.77	             0.00	            0.00
 		3345551	0230	MRE014	CELEROL L7003 500G 0-904-17-345-2	UN	        6	       0	       0	        3,900.71	             0.00	            0.00
-		3346264	0230	MRE012	PANEL LED 2X2 40W DL LUXLITE	UN	        2	       0	       0	          456.19	             0.00	            0.00
-		3346264	0280	MRE012	PANEL LED 2X2 40W DL LUXLITE	UN	       15	       0	       0	        3,421.41	             0.00	            0.00
+		3346264	0230	MRE012	PANEL LED 2X2 40W DL LUXLITE	UN	       17	       0	       0	        3,877.60	             0.00	            0.00
 		3346337	0230	MRE003	RETENEDOR 17 X 47 X 8	UN	        8	       0	       0	           66.61	             0.00	            0.00
 		3346383	0230	MRE006	SPROCKET 60B 27	UN	        3	       0	       0	        1,051.33	             0.00	            0.00
 		3346389	0230	MRE013	TORNILLO HEX. 1/2" x 3" INOX.	UN	       25	       0	       0	          470.38	             0.00	            0.00
 		3346420	0230	MRE013	TORNILLO HEX. 5/8" x 2" INOX.	UN	       19	       0	       0	          404.92	             0.00	            0.00
 		3346421	0230	MRE013	TORNILLO HEX. 5/8" x 3 1/2" INOX.	UN	       25	       0	       0	          669.75	             0.00	            0.00
-		3346703	0230	MRE012	PLACA DOBLE P/INTERPERIE EAGLE	UN	        3	       0	       0	           59.74	             0.00	            0.00
 		3346704	0230	MRE012	ARMADURA DOBLE 2P+T125V BEIGE EAGLE	UN	        6	       0	       0	           31.18	             0.00	            0.00
 		3346705	0230	MRE012	CAJA RECT. PLAST. P/CANAL EAGLE	UN	       30	       0	       0	          316.52	             0.00	            0.00
 		3346768	0230	MRE002	RODAMIENTO 6410 C3	UN	        1	       0	       0	          506.25	             0.00	            0.00
@@ -1524,7 +1515,7 @@
 		3347218	0230	MRE002	TAPA ECY 206 SKF	UN	        8	       0	       0	          244.32	             0.00	            0.00
 		3347225	0230	MRE005	JUEGO DE JUNTAS DNC-63-PPV-A	UN	        3	       0	       0	        5,350.24	             0.00	            0.00
 		3347526	0230	MRE007	SPROCK Ø3.1" 79MM 16 DIENTES EJE 40MM	UN	        9	       0	       0	        1,943.26	             0.00	            0.00
-		3347527	0230	MRE011	RESORTE P/CONJUNTO TULIPA EMPAC.	UN	       80	       0	       0	       12,500.00	             0.00	            0.00
+		3347527	0230	MRE011	RESORTE P/CONJUNTO TULIPA EMPAC.	UN	       77	       0	       0	       12,031.25	             0.00	            0.00
 		3347545	0230	MRE001	VALVULA DE BOLA 1/4" 150 PSI	UN	       16	       0	       0	        1,143.16	             0.00	            0.00
 		3347546	0230	MRE005	MANOMETRO 2.5" 0-200 PSI	UN	       11	       0	       0	        1,388.28	             0.00	            0.00
 		3347663	0230	MRE005	MODULO CULATA DELANTERA P/DNC-63-PPV	UN	        5	       0	       0	        6,299.57	             0.00	            0.00
@@ -1537,7 +1528,7 @@
 		3351110	0230	MRE002	RODAMIENTO FIJO BOLAS 6314C3	UN	        2	       0	       0	        1,798.80	             0.00	            0.00
 		3351560	0230	MRE002	RODAMIENTO 6207-2Z/C3GJN	UN	        3	       0	       0	          168.04	             0.00	            0.00
 		3351639	0230	MRE012	VENTILADOR 24VDC 80X80X25MM	UN	        5	       0	       0	          515.44	             0.00	            0.00
-		3351644	0230	MRE011	BROCA ESCALONADA P/AVELLANAR DE 1/4-3/4"	UN	       16	       0	       0	        1,428.62	             0.00	            0.00
+		3351644	0230	MRE011	BROCA ESCALONADA P/AVELLANAR DE 1/4-3/4"	UN	       15	       0	       0	        1,339.33	             0.00	            0.00
 		3352102	0230	MRE012	SENSOR INDUCTIVO E2BS08LS02MCB1	UN	        2	       0	       0	          732.14	             0.00	            0.00
 		3352103	0230	MRE012	CABLE CONECTOR M8 XS3FM8PVC3S5M	UN	        4	       0	       0	          722.85	             0.00	            0.00
 		3352283	0230	MRE011	ELECTRODO TUGSTENO P/TIG PUNT VERDE 1/16	UN	        6	       0	       0	          193.45	             0.00	            0.00
@@ -1547,14 +1538,13 @@
 		3352407	0230	MRE011	VALVULA CHECK DE 1 ½# CED. 80	UN	        1	       0	       0	        1,053.34	             0.00	            0.00
 		3352409	0230	MRE012	TUBO LED T8 18 W. WESTINGHOUSE	UN	       40	       0	       0	        1,037.86	             0.00	            0.00
 		3352517	0230	MRE012	SEN0003 SEN MOVIMIENTO 800W PARED LUXITE	UN	        2	       0	       0	          188.39	             0.00	            0.00
-		3352519	0230	MRE012	MICRO RELE 110 VOLTIOS CON BASE	UN	       15	       0	       0	        3,741.81	             0.00	            0.00
+		3352519	0230	MRE012	MICRO RELE 110 VOLTIOS CON BASE	UN	       14	       0	       0	        3,492.36	             0.00	            0.00
 		3352571	0230	MRE005	MANOMETRO DIAL 4" 0-100 PSI 1/2"NPTM	UN	        1	       0	       0	          259.19	             0.00	            0.00
 		3352573	0230	MRE010	CINTA METRICA 8M. PUNTA MAGNETICA	UN	       15	       0	       0	        1,674.15	             0.00	            0.00
 		3352954	0230	MRE005	GRASA ESPECIAL FESTO 20 ML. LUB-KB2	UN	        3	       0	       0	          227.57	             0.00	            0.00
 		3352956	0230	MRE005	VASO P/LF/LFR/-D-MAXI-A	UN	        1	       0	       0	        1,153.41	             0.00	            0.00
 		3352957	0230	MRE005	VASO P/LFMA/B-MAXI-A	UN	        1	       0	       0	        1,445.62	             0.00	            0.00
 		3352958	0230	MRE002	RODAMIENTO RIGIDO DE BOLAS 6008-85	UN	        6	       0	       0	        3,988.98	             0.00	            0.00
-		3353038	0230	MRE012	SENSOR FOTOELECTRICO WTF12G-3P2432	UN	        1	       0	       0	        3,928.88	             0.00	            0.00
 		3353248	0230	MRE013	TORNILLO HEX. 8 X 120MM INOX.	UN	        9	       0	       0	          220.58	             0.00	            0.00
 		3353251	0230	MRE012	AMPLIFICADOR BOSCH VT-VSPA2-50-1X/T1	UN	        1	       0	       0	       21,703.51	             0.00	            0.00
 		3353425	0230	MRE012	CABLE # 12 THHN ROJO	M	      200	       0	       0	          945.84	             0.00	            0.00
@@ -1578,8 +1568,9 @@
 		3357213	0230	MRE012	CERAPHANT PTP33B-AA3M1PGB3EJ 2" CLAMP	UN	        2	       0	       0	       11,281.26	             0.00	            0.00
 		3357302	0230	MRE011	CANDADO 40MM MASTER LOCK 3D37402SP	UN	       17	       0	       0	        2,140.18	             0.00	            0.00
 		3357303	0230	MRE011	LLAVE MAESTRA DE CANDDO MASTER LOCK 3D	UN	        1	       0	       0	           60.72	             0.00	            0.00
+		3357313	0230	MRE011	LLAVE P/LAVABO INDIVIDUAL C/ SENSOR	UN	        5	       0	       0	        4,419.65	             0.00	            0.00
 		3357406	0230	MRE011	TOPE PARA PUERTA AL PISO DE 4"	UN	        3	       0	       0	          141.14	             0.00	            0.00
-		3357440	0230	MOP101	RELANIT 100	GLN	       66	       0	       0	       23,780.83	             0.00	            0.00
+		3357440	0230	MOP101	RELANIT 100	GLN	       63	       0	       0	       22,699.87	             0.00	            0.00
 		3357466	0230	MRE014	CEPSA GRASA BLAMEDOL GB2 NSF	LB	       18	       0	       0	        1,086.86	             0.00	            0.00
 		3357468	0230	MRE014	CEPSA ENGRANAJES HP ISO 320	L	      180	       0	       0	        7,031.25	             0.00	            0.00
 		3357562	0230	MRE001	MIRILLA PARA TUBO CLAMP SS316 2 " INOXPA	UN	        2	       0	       0	        2,053.58	             0.00	            0.00
@@ -1630,7 +1621,7 @@
 		3360180	0230	MRE011	POSTE MOVIL D/PINZA LLEN. L3 A.INOX 304	UN	        7	       0	       0	        2,031.26	             0.00	            0.00
 		3360181	0230	MRE011	POSTE FIJO D/PINZA LLEN. L3 A.INOX 304	UN	        6	       0	       0	          937.50	             0.00	            0.00
 		3360208	0230	MRE012	SENSOR REFLECTIVO O5G500 O5PGFAKG/US	UN	        2	       0	       0	        6,937.00	             0.00	            0.00
-		3360279	0230	MRE012	LAMPRA T/CAMPANA LED 200WTS LUZ BLANCA	UN	       12	       0	       0	        7,767.84	             0.00	            0.00
+		3360279	0230	MRE012	LAMPRA T/CAMPANA LED 200WTS LUZ BLANCA	UN	        7	       0	       0	        4,531.24	             0.00	            0.00
 		3360417	0230	MRE109	SELLO MECANICO COMP/VILTER 448 2 1/2"	UN	        1	       0	       0	        8,125.00	             0.00	            0.00
 		3360460	0230	MRE011	VALVULA FLOTE 1/2" BRONCE COMPLETO	UN	        2	       0	       0	          683.93	             0.00	            0.00
 		3360461	0230	MRE014	CEPSA ENGRANAJES HPX 460	L	       40	       0	       0	        3,312.50	             0.00	            0.00
@@ -1682,7 +1673,7 @@
 		3396091	0230	MRE001	FLANGE INOX  2 1/2"	UN	        1	       0	       0	          437.50	             0.00	            0.00
 		3396834	0230	MRE003	RETENEDOR 42433	UN	        2	       0	       0	          443.00	             0.00	            0.00
 		3396841	0230	MRE002	RODAMIENTO M822049	UN	        4	       0	       0	        6,303.60	             0.00	            0.00
-		3397314	0280	MRE012	CABLE EXTENSION USB MACHO-HEMBRA 15 FT	UN	        2	       0	       0	          460.00	             0.00	            0.00
+		3397314	0230	MRE012	CABLE EXTENSION USB MACHO-HEMBRA 15 FT	UN	        2	       0	       0	          460.00	             0.00	            0.00
 		339857	0230	MRE201	2711P-RDTC10C PANEL VIEW PLUS 1000	UN	        1	       0	       0	       17,691.97	             0.00	            0.00
 		3399005	0230	MRE003	RETENEDOR CR 19832 2 3/4"X2"X3/8"	UN	        1	       0	       0	           41.07	             0.00	            0.00
 		3399352	0230	MRE535	8L92000036 UPGRADE PLANCHADOR 12OZ	UN	        1	       0	       0	        8,562.71	             0.00	            0.00
@@ -2532,10 +2523,10 @@
 		3456100	0231	MRE117	COJINETE SOPORTE BARRA INYECTORAS 07-763	UN	        5	       0	       0	        1,023.50	             0.00	            0.00
 		3456985	0231	MRE117	Rotor RZ28 20978537	UN	        2	       0	       0	       14,212.47	             0.00	            0.00
 		345706	0230	MRE443	PEINE DE TRANSFERENCIA MA901971	UN	       20	       0	       0	       11,152.59	             0.00	            0.00
-		3458365	0231	MRE1196	MUELLE MOL.CM.1X10X17,5 301999229129	UN	       10	       0	       0	        1,109.90	             0.00	            0.00
-		3458376	0231	MRE1196	CASQUILLO P-0060200 301999229128	UN	       10	       0	       0	        6,284.97	             0.00	            0.00
-		3458377	0231	MRE1196	TORNILLO M4X10 ISO 4762 301999229130	UN	       10	       0	       0	           37.35	             0.00	            0.00
-		3458378	0231	MRE1196	CLAVIJA P-0060198 301999229127	UN	       10	       0	       0	        9,475.60	             0.00	            0.00
+		3458365	0231	MRE1196	MUELLE MOL.CM.1X10X17,5 301999229129	UN	        8	       0	       0	          887.92	             0.00	            0.00
+		3458376	0231	MRE1196	CASQUILLO P-0060200 301999229128	UN	        8	       0	       0	        5,027.98	             0.00	            0.00
+		3458377	0231	MRE1196	TORNILLO M4X10 ISO 4762 301999229130	UN	        8	       0	       0	           29.88	             0.00	            0.00
+		3458378	0231	MRE1196	CLAVIJA P-0060198 301999229127	UN	        8	       0	       0	        7,580.48	             0.00	            0.00
 		3459089	0230	MRE993	CAMARA DE UNIDAD DE DETECCION 906413240	UN	        1	       0	       0	       95,225.94	             0.00	            0.00
 		3459322	0231	MRE569	ABRAZADERA 4032798404	UN	        1	       0	       0	        3,038.16	             0.00	            0.00
 		3459582	0230	MRE1080	VALVULA PFR 0905828328	UN	        1	       0	       0	       22,346.82	             0.00	            0.00
@@ -2679,7 +2670,7 @@
 		349880	0230	MRE108	MANGUERA FLEXIBLE 1/2" X 34	UN	        1	       0	       0	        1,959.82	             0.00	            0.00
 		3500092	0230	MRE008	ADITIVO PARA LIMPIEZA GENERAL	UN	        7	       0	       0	        1,627.07	             0.00	            0.00
 		3500093	0230	MRE008	ADDITIVE-A188-4 X 0.8L	UN	        3	       0	       0	          876.30	             0.00	            0.00
-		3500094	0230	MRE008	TINTA MB243-4X0.8L	UN	        6	       0	       0	       12,521.49	             0.00	            0.00
+		3500094	0230	MRE008	TINTA MB243-4X0.8L	UN	        5	       0	       0	       10,434.57	             0.00	            0.00
 		3500096	0230	MRE011	RESORTE 122MM X 22MM CALIBRE 18" ACERADO	UN	        5	       0	       0	          781.25	             0.00	            0.00
 		3501550	0230	MRE353	20J300A8502 0 JOINT FIBRE	UN	       29	       0	       0	        8,594.33	             0.00	            0.00
 		3501762	0230	MRE002	CHUMACERA UCFTP 207 TERMOPLASTICA 35MM	UN	        1	       0	       0	        1,337.50	             0.00	            0.00
@@ -2695,6 +2686,7 @@
 		3503170	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-RT	M	       50	       0	       0	        1,393.00	             0.00	            0.00
 		3503171	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-GN	M	       50	       0	       0	        1,393.00	             0.00	            0.00
 		3503172	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-GE	M	       50	       0	       0	        1,393.00	             0.00	            0.00
+		3503272	0230	MRE012	TRANSMISOR DE PRESION PHT-RB1X0ST10S0AM	UN	        1	       0	       0	        7,651.40	             0.00	            0.00
 		3504072	0230	MRE001	FERRULA CLAPM INOX 1" S35PM04S13	UN	        1	       0	       0	           44.64	             0.00	            0.00
 		3504372	0230	MRE001	JUNTA EPDM DN70 PARA VALVULA MARIPOSA	UN	        2	       0	       0	          916.67	             0.00	            0.00
 		3504425	0230	MRE011	FILTRO R928005873 H10XL-A00-0-M REXROTH	UN	        2	       0	       0	        6,044.12	             0.00	            0.00
@@ -2702,7 +2694,7 @@
 		3504971	0230	MRE003	RETENEDOR 100*89*09	UN	        2	       0	       0	        1,242.85	             0.00	            0.00
 		350508	0230	MRE475	JUNTA C130GIUNT0017	UN	        1	       0	       0	        3,230.55	             0.00	            0.00
 		3505082	0230	MRE012	CONTACTOR SCHNEIDER ELECTRIC LC1K09	UN	        2	       0	       0	        2,254.48	             0.00	            0.00
-		3505083	0230	MRE014	ACEITE LUNARIA NH 68	GLN	       55	       0	       0	        9,470.65	             0.00	            0.00
+		3505083	0230	MRE014	ACEITE LUNARIA NH 68	GLN	       50	       0	       0	        8,609.68	             0.00	            0.00
 		3505085	0230	MRE012	FUSIBLE TIPO K 200AMP	UN	        6	       0	       0	          401.80	             0.00	            0.00
 		3505198	0230	MRE012	RECTIFICADOR DE FRENO 8253846 SEW	UN	        2	       0	       0	          885.00	             0.00	            0.00
 		3505220	0230	MRE012	TUBO PORTAFUSIBLE 15KV 200A	UN	        6	       0	       0	        4,258.81	             0.00	            0.00
@@ -2755,13 +2747,15 @@
 		3511549	0230	MRE011	PLACA DE ENTRADA IZQ POS 19S PMR0138PACK	UN	        1	       0	       0	        2,193.75	             0.00	            0.00
 		3511550	0230	MRE011	BANDERIN INTERCAMBIO POS 14 PMR0135PACK	UN	        1	       0	       0	        6,579.46	             0.00	            0.00
 		3511970	0230	MRE108	VALVULA SELENOIDE BURKE 6430 D8.0 NBR MS	UN	        2	       0	       0	        9,620.66	             0.00	            0.00
-		3512062	0280	MRE012	BATERIA LITIO AA 3.6V LS14500 LISOCL2	UN	        6	       0	       0	        1,227.00	             0.00	            0.00
+		3512062	0230	MRE012	BATERIA LITIO AA 3.6V LS14500 LISOCL2	UN	        6	       0	       0	        1,227.00	             0.00	            0.00
 		351239	0230	MRE507	RODAMIENTO INA SL045005-PP 5043448	UN	       26	       0	       0	       13,816.52	             0.00	            0.00
 		3512779	0230	MRE012	CAUDALI ULTRA TUF-2000H RS232 TS-2-HT	UN	        1	       0	       0	        5,336.61	             0.00	            0.00
+		3512793	0230	MRE012	Sensor de presión PBSH-RB010SD5S0D5A0Z	UN	        2	       0	       0	       15,952.86	             0.00	            0.00
 		3512794	0230	MRE012	VENTILA PARA SERVO 8214 JH3 EBM-PAPST	UN	        1	       0	       0	          652.50	             0.00	            0.00
 		3512933	0230	MRE012	INT SEGURIDAD S/CONTACTO RE15-SAC	UN	        6	       0	       0	        4,667.16	             0.00	            0.00
 		3512934	0230	MRE012	BLOQUEO SEGURIDAD I110-E0233	UN	        3	       0	       0	       11,329.29	             0.00	            0.00
 		3512935	0230	MRE012	ACCIONADOR SEGURIDAD IE15-S1	UN	        3	       0	       0	          608.58	             0.00	            0.00
+		3512936	0230	MRE012	FOTOCÉLULA SICK GRL18-F2452	UN	        6	       0	       0	        7,298.58	             0.00	            0.00
 		3512939	0231	MRE001	81734_EMPAQUE_VALV_MARIPO, DN 80, EPDM	UN	       10	       0	       0	        2,348.80	             0.00	            0.00
 		3512940	0231	MRE001	10253813_COJI VALONA Ø 15 X Ø 17X 12 MM	UN	       20	       0	       0	          633.02	             0.00	            0.00
 		3512941	0231	MRE001	10099914_ANILLO DE JUNTA DN 80 K-FLEX	UN	       20	       0	       0	        2,491.22	             0.00	            0.00
@@ -2776,7 +2770,10 @@
 		3512950	0231	MRE001	10099911_ANILLO DE JUNTA DN 40 K-FLEX	UN	        6	       0	       0	          493.28	             0.00	            0.00
 		3513129	0230	MRE004	CORREA TORQ FLEX XPA3000 OPTIBELT 13X10	UN	        4	       0	       0	        1,587.52	             0.00	            0.00
 		351314	0230	MRE508	BUJE PLASTICO JUN 01 16 5037795	UN	      256	       0	       0	       20,641.77	             0.00	            0.00
+		3513155	0230	MRE012	SENSOR REFLEX WL250-2P2431 SICK	UN	        1	       0	       0	        2,630.71	             0.00	            0.00
+		3513206	0230	MRE012	INT SEG POS 2NC/2NA SICK I110-PA223	UN	        1	       0	       0	          799.29	             0.00	            0.00
 		3513282	0230	MRE002	CHUMACERA CUAD INOX UCF 211-32 SS	UN	        1	       0	       0	        2,165.18	             0.00	            0.00
+		3513421	0230	MRE012	FUSIBLE CC 4A 600VAC LITTELFUSE KLDR004	UN	        3	       0	       0	        1,067.82	             0.00	            0.00
 		351383	0230	MRE113	TUERCA HHA016/26/210823	UN	        7	       0	       0	           35.87	             0.00	            0.00
 		351384	0230	MRE113	CASQUILLO 80000149542 / 149542/22/210826	UN	       36	       0	       0	        2,087.56	             0.00	            0.00
 		351388	0230	MRE113	PREMONT. DESCOMPRESION ELENCO XR21AA130A	UN	        3	       0	       0	       33,196.90	             0.00	            0.00
@@ -2841,7 +2838,7 @@
 		358355	0230	MRE569	DESACELERADOR P/N SP-22988.8002934000	UN	       11	       0	       0	       14,859.64	             0.00	            0.00
 		358529	0230	MRE013	TUERCA HEX. 1/2" GRADO 5	UN	       50	       0	       0	           45.99	             0.00	            0.00
 		358530	0230	MRE013	ROLDANA PLANA 1/2" GRADO 5	UN	       58	       0	       0	           60.43	             0.00	            0.00
-		358571	0230	MRE013	ROLDANA DE PRESION 1/2" GRADO 5	UN	       90	       0	       0	          116.17	             0.00	            0.00
+		358571	0230	MRE013	ROLDANA DE PRESION 1/2" GRADO 5	UN	       84	       0	       0	          108.43	             0.00	            0.00
 		358572	0230	MRE013	TORNILLO HEX. 1/2" X 2" R. CORRIDA GRADO	UN	       24	       0	       0	          105.83	             0.00	            0.00
 		358882	0230	MRE131	MODULO ETHERCAT MAST CAN OPEN EL6751	UN	        2	       0	       0	       12,321.44	             0.00	            0.00
 		359101	0230	MRE113	JUNTA 103359 POS06 FIG71719	UN	       31	       0	       0	       32,094.13	             0.00	            0.00
@@ -2868,7 +2865,7 @@
 		359503	0230	MRE569	GRAPA ENGANCHE DE CAVIDAD 4031612500	UN	        6	       0	       0	        5,858.38	             0.00	            0.00
 		359504	0230	MRE569	GRAPA ENGANCHE DE CAVIDAD 4031606800	UN	        8	       0	       0	        7,811.18	             0.00	            0.00
 		360373	0230	MRE115	TORNILLO P/ TULIPA DE ALUMINIO	UN	       30	       0	       0	        1,908.64	             0.00	            0.00
-		360579	0230	MRE535	FILTRO SISTEMA DE VACIO 8L50001239	UN	        2	       0	       0	        4,426.40	             0.00	            0.00
+		360579	0230	MRE535	FILTRO SISTEMA DE VACIO 8L50001239	UN	        1	       0	       0	        2,213.20	             0.00	            0.00
 		360600	0231	MRE535	FILTRO SISTEMA DE HUMOS 8L50003016	UN	        4	       0	       0	        6,008.00	             0.00	            0.00
 		360603	0230	MRE535	CORREA DE TRANSMISION 8L50004666	UN	        1	       0	       0	        3,232.53	             0.00	            0.00
 		360690	0230	MRE524	RESISTENCIA DE PRECUBETA 8L60000244	UN	        6	       0	       0	       15,256.45	             0.00	            0.00
@@ -3052,7 +3049,7 @@
 		374303	0230	MRE569	TOPE 4035068300	UN	        1	       0	       0	        2,741.60	             0.00	            0.00
 		374305	0230	MRE569	FILTERING 5001993 LFP-D-MAXI-5M	UN	        2	       0	       0	          351.37	             0.00	            0.00
 		374306	0230	MRE569	PIPE GST II BLACK 15 BAR 9,5X17 80076676	UN	       40	       0	       0	        1,073.09	             0.00	            0.00
-		374307	0280	MRE569	PERNO SUELTO KRE 30 PP 80031844	UN	       12	       0	       0	        7,446.48	             0.00	            0.00
+		374307	0230	MRE569	PERNO SUELTO KRE 30 PP 80031844	UN	       12	       0	       0	        7,446.48	             0.00	            0.00
 		374308	0230	MRE569	TUERCA E.M12 UNI 5588-6S ZNT 5014824	UN	        4	       0	       0	           15.04	             0.00	            0.00
 		374310	0230	MRE569	TOPE INFERIOR 4009259900	UN	        7	       0	       0	       14,503.29	             0.00	            0.00
 		374311	0230	MRE569	PERNO 4035084801	UN	       24	       0	       0	       12,550.97	             0.00	            0.00
@@ -3391,4 +3388,4 @@
 		399667	0230	MRE117	ACOPLE ELASTICO 0017211/2	UN	        2	       0	       0	       31,189.15	             0.00	            0.00
 		399796	0230	MRE206	ACOPLE ELASTICO	UN	        4	       0	       0	        1,622.88	             0.00	            0.00
 
-	*									   15,493,235.91	             0.00	       48,684.75
+	*									   15,508,704.01	             0.00	       48,684.75
