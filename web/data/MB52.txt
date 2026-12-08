@@ -1,9 +1,10 @@
-07.12.2026                                   Salida dinámica de lista                                                                                        1
+08.12.2026                                   Salida dinámica de lista                                                                                        1
 
 
 		Material	Alm.	Grupo art.	Texto breve material	UMB	LibrUtiliz	Insp.cal.	Bloqueado	Valor libre util.	Valor en insp.cal.	Valor stock bloq.
 
-		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    5,057	       0	       0	       85,574.11	             0.00	            0.00
+		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    3,714	       0	       0	       63,003.18	             0.00	            0.00
+		260515	0280	MGR050	FUEL OIL BUNKER	GLN	    4,000	       0	       0	       67,854.80	             0.00	            0.00
 		300000	0230	MRE001	ABRAZADERA 1 1/2" 13MHHM 119-28 CLAMP SA	UN	        9	       0	       0	          300.35	             0.00	            0.00
 		300002	0230	MRE001	ABRAZADERA 2" 13MHHM 119-30 CLAMP	UN	       14	       0	       0	          492.92	             0.00	            0.00
 		300003	0230	MRE001	ABRAZADERA 3" 13MHHM 119-34 CLAMP	UN	        4	       0	       0	          166.19	             0.00	            0.00
@@ -426,13 +427,13 @@
 		302029	0230	MRE011	FRESA 3/16" 2 FILOS HSS	UN	        2	       0	       0	          196.43	             0.00	            0.00
 		302030	0230	MRE011	FRESA 3/16" 4 FILOS HSS	UN	        4	       0	       0	          340.00	             0.00	            0.00
 		302033	0230	MRE011	FRESA 5/16" 2 FILOS HSS	UN	        9	       0	       0	          883.87	             0.00	            0.00
-		302034	0230	MRE011	FRESA 5/16" 4 FILOS HSS	UN	       15	       0	       0	        1,473.15	             0.00	            0.00
+		302034	0230	MRE011	FRESA 5/16" 4 FILOS HSS	UN	       15	       0	       0	        1,473.16	             0.00	            0.00
 		302062	0230	MRE011	JABON ORANGE TOUGH P/MANOS	GLN	        5	       0	       0	          948.62	             0.00	            0.00
-		302085	0230	MRE011	LIJA DE AGUA No. 100	UN	       41	       0	       0	          144.11	             0.00	            0.00
+		302085	0230	MRE011	LIJA DE AGUA No. 100	UN	       40	       0	       0	          140.60	             0.00	            0.00
 		302091	0230	MRE011	LIJA DE AGUA No. 400	UN	      142	       0	       0	          376.36	             0.00	            0.00
 		302094	0230	MRE011	LIJA DE AGUA No. 80	UN	       29	       0	       0	          177.00	             0.00	            0.00
-		302095	0230	MRE011	LIJA DE ESMERIL No. 80	UN	       77	       0	       0	          445.49	             0.00	            0.00
-		302097	0230	MRE011	LIMPIA CONTACTO ELECTRONICO	UN	       22	       0	       0	        6,458.18	             0.00	            0.00
+		302095	0230	MRE011	LIJA DE ESMERIL No. 80	UN	       72	       0	       0	          416.56	             0.00	            0.00
+		302097	0230	MRE011	LIMPIA CONTACTO ELECTRONICO	UN	       20	       0	       0	        5,871.07	             0.00	            0.00
 		302111	0230	MRE011	MACHUELO 3/16" NC	UN	        4	       0	       0	          119.06	             0.00	            0.00
 		302117	0230	MRE011	MACHUELO 4MM	JGO	       16	       0	       0	          449.45	             0.00	            0.00
 		302120	0230	MRE011	MACHUELO 5MM	JGO	        2	       0	       0	           90.03	             0.00	            0.00
@@ -470,7 +471,7 @@
 		302319	0230	MRE011	SEGURO INTERNO 45mm HIERRO NEGRO	UN	       10	       0	       0	          518.51	             0.00	            0.00
 		302320	0230	MRE011	SEGURO INTERNO 55 MM INOXIDABLE	UN	        2	       0	       0	          593.57	             0.00	            0.00
 		302326	0230	MRE011	SELLADOR ADHESIVO 609-31 LOCTITE VERDE	UN	        1	       0	       0	          267.41	             0.00	            0.00
-		302329	0230	MRE011	SELLO MECANICO 1 1/2" PAC SEAL	UN	       15	       0	       0	        2,343.85	             0.00	            0.00
+		302329	0230	MRE011	SELLO MECANICO 1 1/2" PAC SEAL	UN	       14	       0	       0	        2,187.59	             0.00	            0.00
 		302330	0230	MRE011	SELLO MECANICO 1-1/4IN	UN	       20	       0	       0	        2,321.42	             0.00	            0.00
 		302331	0230	MRE011	SELLO MECANICO 1 1/8"	UN	       18	       0	       0	        1,607.13	             0.00	            0.00
 		302332	0230	MRE011	SELLO MECANICO 1 3/4" RESORTE LARGO.	UN	        6	       0	       0	        1,339.29	             0.00	            0.00
@@ -544,7 +545,7 @@
 		302622	0230	MRE012	BOBINA TIPO MSFW 110 V.PLANO 2-592 FESTO	UN	        2	       0	       0	          534.70	             0.00	            0.00
 		302651	0230	MRE012	CABLE BELDEN 2*20AWG BLINDADO	TF	       48	       0	       0	          366.39	             0.00	            0.00
 		302652	0230	MRE012	CABLE BELDEN 4*22AWG BLINDADO 9940	TF	      328	       0	       0	        4,952.77	             0.00	            0.00
-		302657	0230	MRE012	CABLE TSJ 4*12AWG	M	      100	       0	       0	        2,735.55	             0.00	            0.00
+		302657	0230	MRE012	CABLE TSJ 4*12AWG	M	       60	       0	       0	        1,641.33	             0.00	            0.00
 		302659	0230	MRE012	CAJA CUADRADA 4X4IN /TAPADERA	UN	       14	       0	       0	          151.02	             0.00	            0.00
 		302661	0230	MRE012	CAJA DE REGISTRO 4*6*6	UN	        2	       0	       0	           50.36	             0.00	            0.00
 		302674	0230	MRE012	CINCHO PLASTICO 8"	UN	    3,700	       0	       0	          642.41	             0.00	            0.00
@@ -577,7 +578,7 @@
 		302805	0230	MRE012	COPLA ELECTRICA 1/2"	UN	        2	       0	       0	           72.20	             0.00	            0.00
 		302806	0230	MRE012	COPLA ELECTRICA 2"	UN	       30	       0	       0	           17.25	             0.00	            0.00
 		302825	0230	MRE012	ESPIGA TRIFASICA 250V 50A AGUILA	UN	        2	       0	       0	           56.59	             0.00	            0.00
-		302827	0230	MRE012	ESPIGA TIPO PENDULO 110 VOLTIOS POL.	UN	       20	       0	       0	          142.99	             0.00	            0.00
+		302827	0230	MRE012	ESPIGA TIPO PENDULO 110 VOLTIOS POL.	UN	       18	       0	       0	          128.69	             0.00	            0.00
 		302842	0230	MRE012	FLIPON 1*20 SIEMENS	UN	        1	       0	       0	           42.94	             0.00	            0.00
 		302844	0230	MRE012	FLIPON 2*50 AMP. SIEMENS	UN	        3	       0	       0	          329.26	             0.00	            0.00
 		302850	0230	MRE012	FLIPON BIPOLAR 20 AMP.	UN	        3	       0	       0	          329.92	             0.00	            0.00
@@ -610,7 +611,7 @@
 		303101	0230	MRE012	PULSADOR VERDE LUMINOSO E-991-00-030-1	UN	       15	       0	       0	        4,080.00	             0.00	            0.00
 		303102	0230	MRE012	PULSADOR ROJO 110V SIEMEMS COMPLETO	UN	        2	       0	       0	          491.07	             0.00	            0.00
 		303113	0230	MRE012	REFLECTOR PARA INTEMPERIE 110 VAC	UN	       10	       0	       0	        5,187.50	             0.00	            0.00
-		303114	0230	MRE012	REGLETA DE 6 ENTRADAS	UN	        3	       0	       0	          147.33	             0.00	            0.00
+		303114	0230	MRE012	REGLETA DE 6 ENTRADAS	UN	        2	       0	       0	           98.22	             0.00	            0.00
 		303151	0230	MRE012	RIEL 35MM P/BORNERAS/CONTACTORES	M	        4	       0	       0	           93.18	             0.00	            0.00
 		303165	0230	MRE012	SENSOR DE PROXIMIDAD SMEO-01LED-24	UN	        2	       0	       0	        2,279.64	             0.00	            0.00
 		303179	0230	MRE012	SENSOR INDUCTIVO CILIN.18mm.PNP24VDS XS1	UN	        4	       0	       0	        2,469.27	             0.00	            0.00
@@ -618,7 +619,7 @@
 		303212	0230	MRE012	STOP TIPO HONGO ROJO	UN	       16	       0	       0	        4,868.47	             0.00	            0.00
 		303273	0230	MRE012	TERMINAL MACHO AISL.C-63-1203 16-14AWG	UN	       81	       0	       0	          115.83	             0.00	            0.00
 		303310	0230	MRE012	TIMBRE DE CAMPANA 110V.	UN	        2	       0	       0	          263.53	             0.00	            0.00
-		303317	0230	MRE012	TOMACORRIENTE TIPO PENDULO 110V	UN	       17	       0	       0	          182.24	             0.00	            0.00
+		303317	0230	MRE012	TOMACORRIENTE TIPO PENDULO 110V	UN	       15	       0	       0	          160.80	             0.00	            0.00
 		303331	0230	MRE012	TUBO DUCTO 1/2"	TF	       40	       0	       0	          258.10	             0.00	            0.00
 		303366	0230	MRE012	VENTILADOR 120V.TIPO PANEL	UN	        2	       0	       0	          274.00	             0.00	            0.00
 		303370	0230	MRE012	VENTILADOR TIPO PANEL 220V. 60HZ 40W	UN	        3	       0	       0	        7,833.55	             0.00	            0.00
@@ -794,7 +795,7 @@
 		303738	0230	MRE013	TORNILLO HEXAGONAL 6 * 80MM INOX	UN	       20	       0	       0	          209.88	             0.00	            0.00
 		303739	0230	MRE013	TORNILLO HEXAGONAL 10 * 40MM INOX	UN	      412	       0	       0	          888.33	             0.00	            0.00
 		303740	0230	MRE013	TORNILLO HEXAGONAL 10 * 50MMINOX 7180-10	UN	       24	       0	       0	          297.12	             0.00	            0.00
-		303744	0230	MRE013	TORNILLO HEXAGONAL 12 * 25MM INOX	UN	       14	       0	       0	          199.15	             0.00	            0.00
+		303744	0230	MRE013	TORNILLO HEXAGONAL 12 * 25MM INOX	UN	       13	       0	       0	          184.92	             0.00	            0.00
 		303745	0230	MRE013	TORNILLO HEXAGONAL 12 * 40MM INOX	UN	       60	       0	       0	          272.17	             0.00	            0.00
 		303752	0230	MRE013	TORNILLO HEXAGONAL 4 * 60MM INOX	UN	       32	       0	       0	          255.33	             0.00	            0.00
 		303754	0230	MRE013	TORNILLO HEXAGONAL 5 * 16MM INOXIDABLE	UN	       84	       0	       0	           26.04	             0.00	            0.00
@@ -948,7 +949,7 @@
 		311287	0230	MRE011	VALVULA DE BOLA 1" INOX	UN	        2	       0	       0	          339.96	             0.00	            0.00
 		311611	0230	MRE012	TOMACORRIENTE 220V AC 50A P/EMPOTRAR	UN	        3	       0	       0	           91.64	             0.00	            0.00
 		311709	0230	MRE012	PULSADOR LUMINOSO ROJO 24V.	UN	        5	       0	       0	        1,049.15	             0.00	            0.00
-		311710	0230	MRE012	PULSADOR LUMINOSO VERDE 24V.	UN	       32	       0	       0	        6,714.26	             0.00	            0.00
+		311710	0230	MRE012	PULSADOR LUMINOSO VERDE 24V.	UN	       31	       0	       0	        6,504.44	             0.00	            0.00
 		311880	0230	MRE012	GUARDAMOTOR PKZMO-16 10-16A. MOELLER	UN	        6	       0	       0	        6,665.73	             0.00	            0.00
 		312030	0230	MRE012	CABLE TSJ 4*14	M	       35	       0	       0	          572.87	             0.00	            0.00
 		312126	0230	MRE012	MODULO 1769-OB32 AB 32 SALIDAS 24VDC	UN	        1	       0	       0	        3,995.09	             0.00	            0.00
@@ -1515,7 +1516,7 @@
 		3347218	0230	MRE002	TAPA ECY 206 SKF	UN	        8	       0	       0	          244.32	             0.00	            0.00
 		3347225	0230	MRE005	JUEGO DE JUNTAS DNC-63-PPV-A	UN	        3	       0	       0	        5,350.24	             0.00	            0.00
 		3347526	0230	MRE007	SPROCK Ø3.1" 79MM 16 DIENTES EJE 40MM	UN	        9	       0	       0	        1,943.26	             0.00	            0.00
-		3347527	0230	MRE011	RESORTE P/CONJUNTO TULIPA EMPAC.	UN	       77	       0	       0	       12,031.25	             0.00	            0.00
+		3347527	0230	MRE011	RESORTE P/CONJUNTO TULIPA EMPAC.	UN	       70	       0	       0	       10,937.50	             0.00	            0.00
 		3347545	0230	MRE001	VALVULA DE BOLA 1/4" 150 PSI	UN	       16	       0	       0	        1,143.16	             0.00	            0.00
 		3347546	0230	MRE005	MANOMETRO 2.5" 0-200 PSI	UN	       11	       0	       0	        1,388.28	             0.00	            0.00
 		3347663	0230	MRE005	MODULO CULATA DELANTERA P/DNC-63-PPV	UN	        5	       0	       0	        6,299.57	             0.00	            0.00
@@ -1528,7 +1529,7 @@
 		3351110	0230	MRE002	RODAMIENTO FIJO BOLAS 6314C3	UN	        2	       0	       0	        1,798.80	             0.00	            0.00
 		3351560	0230	MRE002	RODAMIENTO 6207-2Z/C3GJN	UN	        3	       0	       0	          168.04	             0.00	            0.00
 		3351639	0230	MRE012	VENTILADOR 24VDC 80X80X25MM	UN	        5	       0	       0	          515.44	             0.00	            0.00
-		3351644	0230	MRE011	BROCA ESCALONADA P/AVELLANAR DE 1/4-3/4"	UN	       15	       0	       0	        1,339.33	             0.00	            0.00
+		3351644	0230	MRE011	BROCA ESCALONADA P/AVELLANAR DE 1/4-3/4"	UN	       14	       0	       0	        1,250.04	             0.00	            0.00
 		3352102	0230	MRE012	SENSOR INDUCTIVO E2BS08LS02MCB1	UN	        2	       0	       0	          732.14	             0.00	            0.00
 		3352103	0230	MRE012	CABLE CONECTOR M8 XS3FM8PVC3S5M	UN	        4	       0	       0	          722.85	             0.00	            0.00
 		3352283	0230	MRE011	ELECTRODO TUGSTENO P/TIG PUNT VERDE 1/16	UN	        6	       0	       0	          193.45	             0.00	            0.00
@@ -1568,7 +1569,7 @@
 		3357213	0230	MRE012	CERAPHANT PTP33B-AA3M1PGB3EJ 2" CLAMP	UN	        2	       0	       0	       11,281.26	             0.00	            0.00
 		3357302	0230	MRE011	CANDADO 40MM MASTER LOCK 3D37402SP	UN	       17	       0	       0	        2,140.18	             0.00	            0.00
 		3357303	0230	MRE011	LLAVE MAESTRA DE CANDDO MASTER LOCK 3D	UN	        1	       0	       0	           60.72	             0.00	            0.00
-		3357313	0230	MRE011	LLAVE P/LAVABO INDIVIDUAL C/ SENSOR	UN	        5	       0	       0	        4,419.65	             0.00	            0.00
+		3357313	0230	MRE011	LLAVE P/LAVABO INDIVIDUAL C/ SENSOR	UN	        5	       0	       0	        4,419.70	             0.00	            0.00
 		3357406	0230	MRE011	TOPE PARA PUERTA AL PISO DE 4"	UN	        3	       0	       0	          141.14	             0.00	            0.00
 		3357440	0230	MOP101	RELANIT 100	GLN	       63	       0	       0	       22,699.87	             0.00	            0.00
 		3357466	0230	MRE014	CEPSA GRASA BLAMEDOL GB2 NSF	LB	       18	       0	       0	        1,086.86	             0.00	            0.00
@@ -1616,8 +1617,7 @@
 		3359938	0230	MRE013	TUERCA HEX 1"NC GRADO 8	UN	       10	       0	       0	          129.50	             0.00	            0.00
 		3359983	0230	MRE007	PERFIL DE DESG TIPO J DE 1" X 3/8 X 1/8	M	       31	       0	       0	        4,995.39	             0.00	            0.00
 		3360050	0230	MRE012	PANEL REDONDO LUXLITE LED0456 24W.	UN	       10	       0	       0	        1,125.00	             0.00	            0.00
-		3360081	0230	MRE001	FILTRO PLIS. MARCOMETAL 24X24X2" MERV 13	UN	        1	       0	       0	        1,078.25	             0.00	            0.00
-		3360116	0230	MRE012	CONTACTOR 25AM BOB24V 3RT2026-AC10 NO+NC	UN	       11	       0	       0	        5,756.00	             0.00	            0.00
+		3360116	0230	MRE012	CONTACTOR 25AM BOB24V 3RT2026-AC10 NO+NC	UN	       11	       0	       0	        5,756.03	             0.00	            0.00
 		3360180	0230	MRE011	POSTE MOVIL D/PINZA LLEN. L3 A.INOX 304	UN	        7	       0	       0	        2,031.26	             0.00	            0.00
 		3360181	0230	MRE011	POSTE FIJO D/PINZA LLEN. L3 A.INOX 304	UN	        6	       0	       0	          937.50	             0.00	            0.00
 		3360208	0230	MRE012	SENSOR REFLECTIVO O5G500 O5PGFAKG/US	UN	        2	       0	       0	        6,937.00	             0.00	            0.00
@@ -1740,6 +1740,7 @@
 		3413616	0230	MRE569	TUBO FLEXIBLE 4009854500	UN	        1	       0	       0	          292.71	             0.00	            0.00
 		3413617	0230	MRE569	REDUCTOR SW030T I=20 PAM56B14 80102878	UN	        1	       0	       0	        1,463.53	             0.00	            0.00
 		3413619	0230	MRE569	MOTOR TN 56B/4 B14 kW 0,09 80072662	UN	        2	       0	       0	        3,946.67	             0.00	            0.00
+		3413642	0230	MRE011	SELLO MECANICO ALTA TEMP TIPO SG1 22MM	UN	        3	       0	       0	        3,415.20	             0.00	            0.00
 		3413721	0230	MRE569	TUBO FLEXIBLE 1"1/2 4030781301	UN	        1	       0	       0	        2,202.99	             0.00	            0.00
 		3413800	0230	MRE855	JUNTA TORICA 17,1X21,8X2 0168600040	UN	        2	       0	       0	          234.64	             0.00	            0.00
 		3414086	0230	MRE420	EJE BUFA INVERSOR L2  INOX D1.1/4L10.5/8	UN	        1	       0	       0	          558.05	             0.00	            0.00
@@ -2686,7 +2687,7 @@
 		3503170	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-RT	M	       50	       0	       0	        1,393.00	             0.00	            0.00
 		3503171	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-GN	M	       50	       0	       0	        1,393.00	             0.00	            0.00
 		3503172	0230	MRE005	MANGUERA NEUMATICA PAN-6X1-GE	M	       50	       0	       0	        1,393.00	             0.00	            0.00
-		3503272	0230	MRE012	TRANSMISOR DE PRESION PHT-RB1X0ST10S0AM	UN	        1	       0	       0	        7,651.40	             0.00	            0.00
+		3503272	0230	MRE012	TRANSMISOR DE PRESION PHT-RB1X0ST10S0AM	UN	        1	       0	       0	        7,651.43	             0.00	            0.00
 		3504072	0230	MRE001	FERRULA CLAPM INOX 1" S35PM04S13	UN	        1	       0	       0	           44.64	             0.00	            0.00
 		3504372	0230	MRE001	JUNTA EPDM DN70 PARA VALVULA MARIPOSA	UN	        2	       0	       0	          916.67	             0.00	            0.00
 		3504425	0230	MRE011	FILTRO R928005873 H10XL-A00-0-M REXROTH	UN	        2	       0	       0	        6,044.12	             0.00	            0.00
@@ -2773,7 +2774,6 @@
 		3513155	0230	MRE012	SENSOR REFLEX WL250-2P2431 SICK	UN	        1	       0	       0	        2,630.71	             0.00	            0.00
 		3513206	0230	MRE012	INT SEG POS 2NC/2NA SICK I110-PA223	UN	        1	       0	       0	          799.29	             0.00	            0.00
 		3513282	0230	MRE002	CHUMACERA CUAD INOX UCF 211-32 SS	UN	        1	       0	       0	        2,165.18	             0.00	            0.00
-		3513421	0230	MRE012	FUSIBLE CC 4A 600VAC LITTELFUSE KLDR004	UN	        3	       0	       0	        1,067.82	             0.00	            0.00
 		351383	0230	MRE113	TUERCA HHA016/26/210823	UN	        7	       0	       0	           35.87	             0.00	            0.00
 		351384	0230	MRE113	CASQUILLO 80000149542 / 149542/22/210826	UN	       36	       0	       0	        2,087.56	             0.00	            0.00
 		351388	0230	MRE113	PREMONT. DESCOMPRESION ELENCO XR21AA130A	UN	        3	       0	       0	       33,196.90	             0.00	            0.00
@@ -3200,6 +3200,7 @@
 		387184	0230	MRE569	JUEGO DE REPUESTOS 80070191	UN	        3	       0	       0	        5,740.70	             0.00	            0.00
 		387186	0230	MRE569	TORNILLO 5022121	UN	       75	       0	       0	          298.00	             0.00	            0.00
 		387333	0230	MRE017	DISPLAY LCP-102 DANFOSS FC 300-130B1107	UN	        1	       0	       0	        1,386.21	             0.00	            0.00
+		387395	0280	MRE532	RASPAD VITON P8-35 35-43-8 GRASVI_00001	UN	       20	       0	       0	        3,257.20	             0.00	            0.00
 		387420	0230	MRE532	CASQUILLO POR ESPIGA P75T03701900	UN	       10	       0	       0	          507.93	             0.00	            0.00
 		387427	0230	MRE532	MUELLE DESENGANCHE P75Q03615500	UN	       24	       0	       0	        1,951.84	             0.00	            0.00
 		387430	0230	MRE532	MUELLE COMPENSACION R KG 20 P75V03767300	UN	        3	       0	       0	        1,557.41	             0.00	            0.00
@@ -3388,4 +3389,4 @@
 		399667	0230	MRE117	ACOPLE ELASTICO 0017211/2	UN	        2	       0	       0	       31,189.15	             0.00	            0.00
 		399796	0230	MRE206	ACOPLE ELASTICO	UN	        4	       0	       0	        1,622.88	             0.00	            0.00
 
-	*									   15,508,704.01	             0.00	       48,684.75
+	*									   15,555,152.36	             0.00	       48,684.75
