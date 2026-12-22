@@ -1,9 +1,9 @@
-21.12.2026                                   Salida dinámica de lista                                                                                        1
+22.12.2026                                   Salida dinámica de lista                                                                                        1
 
 
 		Material	Alm.	Grupo art.	Texto breve material	UMB	LibrUtiliz	Insp.cal.	Bloqueado	Valor libre util.	Valor en insp.cal.	Valor stock bloq.
 
-		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    5,263	       0	       0	       90,765.86	             0.00	            0.00
+		260515	0230	MGR050	FUEL OIL BUNKER	GLN	    7,250	       0	       0	      124,439.48	             0.00	            0.00
 		300000	0230	MRE001	ABRAZADERA 1 1/2" 13MHHM 119-28 CLAMP SA	UN	        9	       0	       0	          300.35	             0.00	            0.00
 		300002	0230	MRE001	ABRAZADERA 2" 13MHHM 119-30 CLAMP	UN	       14	       0	       0	          492.92	             0.00	            0.00
 		300003	0230	MRE001	ABRAZADERA 3" 13MHHM 119-34 CLAMP	UN	        4	       0	       0	          166.19	             0.00	            0.00
@@ -79,11 +79,11 @@
 		300320	0230	MRE002	RODAMIENTO 33061ZKL » 5206	UN	        2	       0	       0	          737.14	             0.00	            0.00
 		300354	0230	MRE002	RODAMIENTO 51110	UN	        2	       0	       0	          100.29	             0.00	            0.00
 		300364	0230	MRE002	RODAMIENTO 2D3KRR2	UN	        2	       0	       0	          464.28	             0.00	            0.00
-		300366	0230	MRE002	RODAMIENTO 6000 2RS	UN	        5	       0	       0	          139.30	             0.00	            0.00
+		300366	0230	MRE002	RODAMIENTO 6000 2RS	UN	        1	       0	       0	           27.86	             0.00	            0.00
 		300368	0230	MRE002	RODAMIENTO 6002 2RS 0-400-30-120-1	UN	       20	       0	       0	          428.60	             0.00	            0.00
 		300369	0230	MRE002	RODAMIENTO 6002 Z HT51	UN	        8	       0	       0	          225.10	             0.00	            0.00
 		300370	0230	MRE002	RODAMIENTO 6003 2RS	UN	       10	       0	       0	          304.36	             0.00	            0.00
-		300371	0230	MRE002	RODAMIENTO 6004 2RS	UN	        7	       0	       0	          220.65	             0.00	            0.00
+		300371	0230	MRE002	RODAMIENTO 6004 2RS	UN	        5	       0	       0	          157.61	             0.00	            0.00
 		300373	0230	MRE002	RODAMIENTO 6004 2Z HT51 (GJN)	UN	       14	       0	       0	          374.06	             0.00	            0.00
 		300376	0230	MRE002	RODAMIENTO 6005-2Z	UN	       23	       0	       0	          860.88	             0.00	            0.00
 		300377	0230	MRE002	RODAMIENTO 6006 2RS	UN	        5	       0	       0	          256.50	             0.00	            0.00
@@ -101,7 +101,7 @@
 		300408	0230	MRE002	RODAMIENTO 6204 ZZ HT 51	UN	       10	       0	       0	          287.50	             0.00	            0.00
 		300409	0230	MRE002	RODAMIENTO 6205 2RS 0-900-41-502-7	UN	        4	       0	       0	          155.36	             0.00	            0.00
 		300410	0230	MRE002	RODAMIENTO 6205 ZZ HT 51	UN	       20	       0	       0	          743.64	             0.00	            0.00
-		300411	0230	MRE002	RODAMIENTO 6206 2RS C3 (CAA476)	UN	        9	       0	       0	          411.84	             0.00	            0.00
+		300411	0230	MRE002	RODAMIENTO 6206 2RS C3 (CAA476)	UN	        7	       0	       0	          320.32	             0.00	            0.00
 		300412	0230	MRE002	RODAMIENTO 6207 2RS	UN	        2	       0	       0	          147.86	             0.00	            0.00
 		300413	0230	MRE002	RODAMIENTO 6208 2RS	UN	        8	       0	       0	          726.07	             0.00	            0.00
 		300414	0230	MRE002	RODAMIENTO 6209 2RS	UN	        6	       0	       0	          668.44	             0.00	            0.00
@@ -331,7 +331,8 @@
 		301716	0230	MRE011	ADAPTADOR MACHO PVC 3/4"	UN	       11	       0	       0	           33.48	             0.00	            0.00
 		301718	0230	MRE011	LUBRICANTE WD-40     BOTE 11 ONZ	UN	       44	       0	       0	        1,858.23	             0.00	            0.00
 		301720	0230	MRE011	FILTRO HIDRAULICO ROSCA NPT 1-1/4"	GLN	        1	       0	       0	        1,704.46	             0.00	            0.00
-		301727	0230	MRE011	ARGON EN CILINDRO	UN	        1	       0	       0	          750.35	             0.00	            0.00
+		301727	0230	MRE011	ARGON EN CILINDRO	UN	        1	       0	       0	          750.36	             0.00	            0.00
+		301727	0280	MRE011	ARGON EN CILINDRO	UN	        1	       0	       0	          750.36	             0.00	            0.00
 		301729	0230	MRE011	AVELLANADOR 1/2" A 45°	UN	        5	       0	       0	          133.90	             0.00	            0.00
 		301730	0230	MRE011	AVELLANADOR 1/4" A 1" 90° RECTO	UN	        1	       0	       0	          407.91	             0.00	            0.00
 		301731	0230	MRE011	AVELLANADOR 3/4" 45° RAIZ 1/2"	UN	        4	       0	       0	        2,306.98	             0.00	            0.00
@@ -364,7 +365,6 @@
 		301818	0230	MRE011	CEPILLO DE ALAMBRE PLÁSTICO 30CM	UN	       20	       0	       0	          174.20	             0.00	            0.00
 		301819	0230	MRE011	CEPILLO DE ALAMBRE CIRCULAR	UN	       30	       0	       0	          401.25	             0.00	            0.00
 		301827	0230	MRE011	CHORRO 1/2" CON ROSCA	UN	        6	       0	       0	          410.72	             0.00	            0.00
-		301832	0230	MRE011	CINTA 2" SEÑALIZACION AMARILLA	UN	        5	       0	       0	          437.91	             0.00	            0.00
 		301833	0230	MRE011	CINTA 5" 30 PRECAUCION AMARILLA	UN	        3	       0	       0	          368.29	             0.00	            0.00
 		301834	0230	MRE011	CINTA DE AISLAR SCOTCH NO. 33	UN	       32	       0	       0	        1,144.93	             0.00	            0.00
 		301835	0230	MRE011	CINTA DE ALUMINIO 2"" AUTOADHESIVA	UN	       16	       0	       0	        1,225.01	             0.00	            0.00
@@ -525,8 +525,6 @@
 		302575	0230	MRE012	BATERIA 1.5 V TIPO "D" GRANDE	UN	       48	       0	       0	          853.28	             0.00	            0.00
 		302576	0230	MRE012	BATERIA 3.6 V P/SIMATIC 100 U SIEMENS	UN	        3	       0	       0	        2,441.07	             0.00	            0.00
 		302577	0230	MRE012	BATERIA 9V CUADRADA	UN	       15	       0	       0	          417.98	             0.00	            0.00
-		302578	0230	MRE012	BATERIA ALCALINA DOBLE AA	UN	      117	       0	       0	        1,549.10	             0.00	            0.00
-		302579	0230	MRE012	BATERIA ALCALINA TIPO "C" 1.5V	UN	      116	       0	       0	        1,906.54	             0.00	            0.00
 		302580	0230	MRE012	BATERIA ALCALINA TRIPLE AAA ENERGIZER	UN	      106	       0	       0	          796.27	             0.00	            0.00
 		302583	0230	MRE012	BATERIA RECARG. 4.8VDC /270MAH /CR-P2 6V	UN	        3	       0	       0	          941.77	             0.00	            0.00
 		302599	0230	MRE012	BOBINA 120V. 60HZ DANFOSS	UN	        2	       0	       0	        1,419.63	             0.00	            0.00
@@ -813,7 +811,7 @@
 		303810	0230	MRE013	UNION PARA CADENA N. 80	UN	       11	       0	       0	          116.04	             0.00	            0.00
 		303811	0230	MRE013	ROLDANA DE PRESION 3MM INOX	UN	       58	       0	       0	           47.24	             0.00	            0.00
 		303819	0230	MRE014	ACEITE HIDRAULIC AW ISO 46	GLN	       15	       0	       0	        2,594.87	             0.00	            0.00
-		303827	0230	MRE014	ACEITE RANDO 68 CENTRAL HIDRAULICA	GLN	       55	       0	       0	       10,803.64	             0.00	            0.00
+		303827	0230	MRE014	ACEITE RANDO 68 CENTRAL HIDRAULICA	GLN	      110	       0	       0	       21,607.29	             0.00	            0.00
 		303829	0230	MRE014	ACEITE SOLUBLE PARA TORNO	GLN	        5	       0	       0	        1,796.87	             0.00	            0.00
 		303849	0230	MRE014	GRASA MOLUB ALLOY 860/220-2	LB	       32	       0	       0	        3,552.13	             0.00	            0.00
 		303854	0230	MRE014	GRASA TRIBOL 936 SFH	LB	       19	       0	       0	        2,012.39	             0.00	            0.00
@@ -850,14 +848,13 @@
 		304674	0230	MRE001	TUBO 2" ACERO INOX 304	UN	        2	       0	       0	          943.89	             0.00	            0.00
 		304706	0230	MRE002	RODAMIENTO 30203	UN	        6	       0	       0	          412.85	             0.00	            0.00
 		304781	0230	MRE003	RETENEDOR 20*52*7	UN	        4	       0	       0	          199.29	             0.00	            0.00
-		304787	0230	MRE003	RETENEDOR 30*62*7	UN	        4	       0	       0	          119.65	             0.00	            0.00
+		304787	0230	MRE003	RETENEDOR 30*62*7	UN	        2	       0	       0	           59.82	             0.00	            0.00
 		304804	0230	MRE003	RETENEDOR 45X62X8	UN	        6	       0	       0	          301.45	             0.00	            0.00
 		304839	0230	MRE004	CORREA B87	UN	        2	       0	       0	          157.36	             0.00	            0.00
 		304849	0230	MRE005	RACOR CODO QSL 1/8-4	UN	        5	       0	       0	          130.59	             0.00	            0.00
 		304856	0230	MRE006	SPROCKET 60B-18	UN	        2	       0	       0	          258.49	             0.00	            0.00
 		305136	0230	MRE011	TUBO GALVANIZADO DE 1/2	UN	        9	       0	       0	        1,092.40	             0.00	            0.00
 		305138	0230	MRE011	TUBO PVC DE 1/2"	UN	        3	       0	       0	           81.16	             0.00	            0.00
-		305185	0230	MRE012	UPS 850VA 120V APC	UN	        7	       0	       0	        8,295.00	             0.00	            0.00
 		305201	0230	MRE012	BORNE A TIERRA AB1T432	UN	       15	       0	       0	          308.85	             0.00	            0.00
 		305392	0230	MRE013	TORNILLO HEX. 3/4" * 4"	UN	       49	       0	       0	          809.48	             0.00	            0.00
 		305401	0230	MRE013	TORNILLO AUTORROSCABLE 1X8	UN	      155	       0	       0	          123.70	             0.00	            0.00
@@ -877,7 +874,7 @@
 		307258	0230	MRE013	TORNILLO ALLEN 1/4" * 3"	UN	       19	       0	       0	           97.35	             0.00	            0.00
 		307259	0230	MRE013	TORNILLO ALLEN 6*50MM INOX	UN	       56	       0	       0	          109.41	             0.00	            0.00
 		307260	0230	MRE013	TORNILLO ALLEN 8 * 20MM INOX	UN	       40	       0	       0	          348.40	             0.00	            0.00
-		307305	0230	MRE012	TEMPORIZADOR SIEMENS 0-20S	UN	        5	       0	       0	        2,477.67	             0.00	            0.00
+		307305	0230	MRE012	TEMPORIZADOR SIEMENS 0-20S	UN	        3	       0	       0	        1,486.60	             0.00	            0.00
 		307342	0230	MRE001	CODO 2", 45° SOLDABLE INOX	UN	        2	       0	       0	          205.40	             0.00	            0.00
 		307416	0230	MRE003	RETENEDOR 30*47*7	UN	        5	       0	       0	          138.77	             0.00	            0.00
 		307437	0230	MRE005	RACOR QS-12	UN	        9	       0	       0	          501.38	             0.00	            0.00
@@ -885,7 +882,7 @@
 		307747	0230	MRE013	TORNILLO HEX. 5/16" * 3 1/2"	UN	       47	       0	       0	          446.55	             0.00	            0.00
 		307855	0230	MRE004	CORREA B54	UN	        6	       0	       0	          429.51	             0.00	            0.00
 		307980	0230	MRE013	ESPARRAGO 16 MM INOX	TF	        2	       0	       0	          441.08	             0.00	            0.00
-		307991	0230	MRE011	CANDADO 20mm	UN	       10	       0	       0	          263.36	             0.00	            0.00
+		307991	0230	MRE011	CANDADO 20mm	UN	        6	       0	       0	          158.02	             0.00	            0.00
 		308001	0230	MRE011	TUBO 1/4 INOXIDABLE	UN	        3	       0	       0	          514.69	             0.00	            0.00
 		308059	0230	MRE005	RACOR QS-10	UN	        9	       0	       0	          412.64	             0.00	            0.00
 		308070	0230	MRE004	CORREA A39	UN	       10	       0	       0	          507.59	             0.00	            0.00
@@ -1283,7 +1280,7 @@
 		3326332	0230	MRE010	CINTA DE VINIL DE 1/2" AMARILLA 6001343U	UN	        5	       0	       0	        1,833.17	             0.00	            0.00
 		332637	0231	MRE293	O-RING (19*2 EPDM) 0-900-06-028-0	UN	        3	       0	       0	           37.67	             0.00	            0.00
 		3326503	0230	MRE011	LAMINA DE METAL DESPLEGADO4X8X1/8 INOX	UN	        2	       0	       0	        4,076.93	             0.00	            0.00
-		3326543	0230	MRE008	CLEANING V905 Q	UN	        6	       0	       0	            0.00	             0.00	            0.00
+		3326543	0230	MRE008	CLEANING V920-Q	UN	        6	       0	       0	            0.00	             0.00	            0.00
 		3326571	0230	MRE007	PERFIL 20MM*20MM DIVISOR DE PAQUETES	TF	        6	       0	       0	          937.50	             0.00	            0.00
 		3326615	0230	MRE001	REDUCCION BUSHING 3/4" A 3/8" INOX ROSCA	UN	        3	       0	       0	           41.29	             0.00	            0.00
 		3326651	0230	MRE007	FAJA ROUGH-TOP NEGRA 350MM BANDA PLANA	M	    2.540	       0	       0	          566.95	             0.00	            0.00
@@ -1316,7 +1313,6 @@
 		3331827	0230	MRE012	VARIADOR POWERFLEX525 1HP	UN	        1	       0	       0	        5,705.00	             0.00	            0.00
 		3331829	0230	MRE011	SPROCKETSSW1000 - 18T 40MM	UN	       10	       0	       0	        7,946.43	             0.00	            0.00
 		3331874	0230	MRE012	VARIADOR DANFOSS FC302 3KW 4HP 380/500V	UN	        1	       0	       0	       12,144.82	             0.00	            0.00
-		3331958	0230	MRE011	SELLADOR ACRILICO SISTA	UN	       25	       0	       0	          863.75	             0.00	            0.00
 		3332004	0230	MRE012	FUENTE SITOP 6EP1935-6MF01 12AH 6-15-40A	UN	        2	       0	       0	        9,980.50	             0.00	            0.00
 		3332035	0230	MRE006	CADENA PARA ACOPLE 5018	UN	       11	       0	       0	        2,042.83	             0.00	            0.00
 		3332097	0230	MRE012	Cable para sensor d Luz Ultra violeta	UN	        1	       0	       0	        1,780.36	             0.00	            0.00
@@ -1344,7 +1340,6 @@
 		3333517	0230	MRE003	RETENEDOR 62*120*12	UN	        3	       0	       0	          575.37	             0.00	            0.00
 		3333873	0230	MRE011	VALVULA DE PEDAL	UN	        0	       0	       4	            0.00	             0.00	        2,946.40
 		3334583	0230	MRE014	KLUBERPLEX BEM 41-132	KG	        4	       0	       0	        1,607.33	             0.00	            0.00
-		3334589	0230	MRE012	UPS 1,500 VA 120 VOLT 60 HZ	UN	        6	       0	       0	       10,755.34	             0.00	            0.00
 		3334640	0230	MRE001	BASE P/ACTUADOR NEUMA P/VALVULA DE 2"	UN	        2	       0	       0	          434.53	             0.00	            0.00
 		3334641	0230	MRE001	BASE P/ACTUADOR NEUMA P/VALVULA DE 2.5"	UN	        6	       0	       0	          736.52	             0.00	            0.00
 		3334650	0230	MRE013	TUERCA DE 1 1/2" INOX	UN	       16	       0	       0	        2,385.31	             0.00	            0.00
@@ -1469,7 +1464,6 @@
 		3344464	0230	MRE013	TORNILLO BUSCA ROSCA # 08 X 2"	UN	       44	       0	       0	           34.75	             0.00	            0.00
 		3344850	0230	MRE011	FIBRA CAFÉ 7440	UN	       51	       0	       0	          596.87	             0.00	            0.00
 		3344851	0230	MRE011	FIBRA MARRON 7447	UN	       25	       0	       0	          384.79	             0.00	            0.00
-		3344852	0230	MRE011	LIMPIADOR STAINLESS STEEL	UN	        3	       0	       0	          281.25	             0.00	            0.00
 		3344853	0230	MRE011	FIBRA POWER 2000	UN	       19	       0	       0	          148.34	             0.00	            0.00
 		3344930	0230	MRE012	MODULO DE SALIDA DIGITAL 1769-OA16	UN	        1	       0	       0	        6,194.15	             0.00	            0.00
 		3344951	0230	MRE011	ACRILICO 3/16" 4 X 8	UN	        3	       0	       0	        2,035.71	             0.00	            0.00
@@ -3046,6 +3040,7 @@
 		379581	0230	MRE739	JOINT FOR SPRING 0383248001	UN	        5	       0	       0	        2,527.15	             0.00	            0.00
 		379656	0230	MRE569	VALVULA 504996500 POS 23	UN	        1	       0	       0	        1,731.47	             0.00	            0.00
 		379892	0230	MRE535	STOP TIPO HONGO CON CAJA M22-PV/KC 11	UN	        3	       0	       0	        1,767.85	             0.00	            0.00
+		380034	0230	MRE289	REPLACEM FILT F.BLOW AD250-PF AL-70819	UN	        2	       0	       0	       10,400.00	             0.00	            0.00
 		380082	0230	MRE451	Fill S0953 Encoder I0V582/00037 70025644	UN	        2	       0	       0	       19,783.90	             0.00	            0.00
 		380218	0230	MRE740	ELECTROVALVULA MN400051	UN	        1	       0	       0	        3,099.42	             0.00	            0.00
 		380229	0230	MRE740	OVEN MODULE (DIO) 24VDC 8A KZ010195	UN	        1	       0	       0	        3,281.95	             0.00	            0.00
@@ -3331,4 +3326,4 @@
 		399667	0230	MRE117	ACOPLE ELASTICO 0017211/2	UN	        2	       0	       0	       31,189.15	             0.00	            0.00
 		399796	0230	MRE206	ACOPLE ELASTICO	UN	        3	       0	       0	        1,217.16	             0.00	            0.00
 
-	*									   14,522,944.16	             0.00	       48,684.75
+	*									   14,553,060.67	             0.00	       48,684.75
